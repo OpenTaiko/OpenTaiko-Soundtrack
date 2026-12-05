@@ -9761,6 +9761,39 @@
         "chartHoFRanks": {}
     },
     {
+        "uniqueId": "aFterImAGEWTgM",
+        "tjaFolderPath": "08 OpenTaiko Chapter VIII\\341 - Afterimage",
+        "tjaFilesPath": [
+            "08 OpenTaiko Chapter VIII\\341 - Afterimage\\Afterimage.ogg",
+            "08 OpenTaiko Chapter VIII\\341 - Afterimage\\Afterimage.tja",
+            "08 OpenTaiko Chapter VIII\\341 - Afterimage\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
+        "tjaMD5": "ca8f12e29cdb1a119e1f2308b13db04f",
+        "chartSize": 3.246,
+        "chartTitle": "Afterimage",
+        "chartTitles": {},
+        "chartSubtitle": "WTGM",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Edit": 10.5,
+            "Oni": 9.2,
+            "Hard": 8.0,
+            "Normal": 7.0,
+            "Easy": 3
+        },
+        "chartMakers": {
+            "Edit": "DiamondN1nja",
+            "Oni": "DiamondN1nja",
+            "Hard": "DiamondN1nja",
+            "Normal": "DiamondN1nja",
+            "Easy": "DiamondN1nja"
+        },
+        "chartAudioFilePath": "preview\\aFterImAGEWTgM.ogg",
+        "chartJacketFilePath": null,
+        "chartHoFRanks": {}
+    },
+    {
         "uniqueId": "tofeelalivephantoskii",
         "tjaFolderPath": "08 OpenTaiko Chapter VIII\\342 - To Feel Alive",
         "tjaFilesPath": [
@@ -9956,6 +9989,38 @@
         },
         "chartAudioFilePath": "preview\\iNDISTinCTmagiCFRaTeLOz.ogg",
         "chartJacketFilePath": "08 OpenTaiko Chapter VIII\\347 - INDISTINCTMAGIC\\INDISTINCTMAGIC.jpg",
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "REverBeraTioNOptKEDitaUtEZZvSnovIELle",
+        "tjaFolderPath": "08 OpenTaiko Chapter VIII\\348 - Reverberation",
+        "tjaFilesPath": [
+            "08 OpenTaiko Chapter VIII\\348 - Reverberation\\reverberation.jpg",
+            "08 OpenTaiko Chapter VIII\\348 - Reverberation\\reverberation.ogg",
+            "08 OpenTaiko Chapter VIII\\348 - Reverberation\\reverberation.tja",
+            "08 OpenTaiko Chapter VIII\\348 - Reverberation\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
+        "tjaMD5": "9bb34a50785a3a6d404f69c3ac1b8411",
+        "chartSize": 3.605,
+        "chartTitle": "\u6b8b\u97ff -Reverberation- -optk edit-",
+        "chartTitles": {},
+        "chartSubtitle": "Autezz vs Novielle",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Oni": 9.6,
+            "Hard": 7,
+            "Normal": 6,
+            "Easy": 5.0
+        },
+        "chartMakers": {
+            "Oni": "bol",
+            "Hard": "bol",
+            "Normal": "bol",
+            "Easy": "bol"
+        },
+        "chartAudioFilePath": "preview\\REverBeraTioNOptKEDitaUtEZZvSnovIELle.ogg",
+        "chartJacketFilePath": "08 OpenTaiko Chapter VIII\\348 - Reverberation\\reverberation.jpg",
         "chartHoFRanks": {}
     },
     {
@@ -10716,6 +10781,40 @@
         "chartHoFRanks": {}
     },
     {
+        "uniqueId": "fleSHPUnkOPENtAiKoEditDAwMII",
+        "tjaFolderPath": "08 OpenTaiko Chapter VIII\\373 - Fleshpunk",
+        "tjaFilesPath": [
+            "08 OpenTaiko Chapter VIII\\373 - Fleshpunk\\Fleshpunk OpenTaiko edit.ogg",
+            "08 OpenTaiko Chapter VIII\\373 - Fleshpunk\\Fleshpunk OpenTaiko edit.tja",
+            "08 OpenTaiko Chapter VIII\\373 - Fleshpunk\\Fleshpunk.jpg",
+            "08 OpenTaiko Chapter VIII\\373 - Fleshpunk\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
+        "tjaMD5": "ed451a997504767270aece0c132b3414",
+        "chartSize": 6.245,
+        "chartTitle": "Fleshpunk (OpenTaiko Edit)",
+        "chartTitles": {},
+        "chartSubtitle": "DawMii",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Edit": 10.6,
+            "Oni": 8.5,
+            "Easy": 1,
+            "Hard": 6,
+            "Normal": 3
+        },
+        "chartMakers": {
+            "Edit": "Komi",
+            "Oni": "DiamondN1nja",
+            "Easy": "DiamondN1nja",
+            "Hard": "DiamondN1nja",
+            "Normal": "DiamondN1nja"
+        },
+        "chartAudioFilePath": "preview\\fleSHPUnkOPENtAiKoEditDAwMII.ogg",
+        "chartJacketFilePath": "08 OpenTaiko Chapter VIII\\373 - Fleshpunk\\Fleshpunk.jpg",
+        "chartHoFRanks": {}
+    },
+    {
         "uniqueId": "PatHEtiCmouSEtAtSuoto",
         "tjaFolderPath": "08 OpenTaiko Chapter VIII\\374 - Pathetic Mouse",
         "tjaFilesPath": [
@@ -10812,6 +10911,39 @@
         },
         "chartAudioFilePath": "preview\\100CaRatsmoKEpoiNTbiLLiUmmOto.ogg",
         "chartJacketFilePath": "08 OpenTaiko Chapter VIII\\377 - 100 Carat Smoke Point\\100 Carat Smoke Point.jpg",
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "iNFIlTraTIONGaMeVersMA11OWlXEnSTRal",
+        "tjaFolderPath": "08 OpenTaiko Chapter VIII\\378 - INFILTRATION",
+        "tjaFilesPath": [
+            "08 OpenTaiko Chapter VIII\\378 - INFILTRATION\\INFILTRATION!! (Game Ver.).ogg",
+            "08 OpenTaiko Chapter VIII\\378 - INFILTRATION\\INFILTRATION!! (Game Ver.).tja",
+            "08 OpenTaiko Chapter VIII\\378 - INFILTRATION\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
+        "tjaMD5": "50ad026d6e257db19c85b845531b9353",
+        "chartSize": 5.51,
+        "chartTitle": "INFILTRATION!! (Game Ver.)",
+        "chartTitles": {},
+        "chartSubtitle": "SMA11OWL & XensTral",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Edit": 11.5,
+            "Oni": 8.8,
+            "Hard": 8.0,
+            "Normal": 7.0,
+            "Easy": 5.0
+        },
+        "chartMakers": {
+            "Edit": "bol",
+            "Oni": "bol,shoutout to sadkay",
+            "Hard": "bol",
+            "Normal": "bol",
+            "Easy": "bol"
+        },
+        "chartAudioFilePath": "preview\\iNFIlTraTIONGaMeVersMA11OWlXEnSTRal.ogg",
+        "chartJacketFilePath": null,
         "chartHoFRanks": {}
     },
     {

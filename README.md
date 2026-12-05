@@ -342,13 +342,14 @@ All OpenTaiko songs, to be used with the OpenTaiko Hub
 338 - Cat's Rule : chilldive - https://soundcloud.com/chilldive (Chart by DiamondN1nja)
 339 - REBOOT SIGNAL : WTGM - https://youtube.com/@kumorarika_official?si=Kkzrj0IDOf_FQ7Jk (Chart by せきあき)
 340 - Unending Freedom ~Dashy's 3-Piece Infinitus~ : Tatsuoto reversed by Dashy, (Chart by DiamondN1nja)
-
+341 - Afterimage : WTGM - https://youtube.com/@kumorarika_official?si=4XHWlHn2f1EZWx3h (Chart by DiamondN1nja)
 342 - To Feel Alive : Phantoskii ft. Adachi Rei - https://www.youtube.com/channel/UCf5X18JsK5n6pK-8GMftOzw (Chart by BeaniCraft)
 343 - CONTINUING HEART : TONE feat. Hatsune Miku - https://youtu.be/d5TlLbK8Fd0?si=Va0Vg0JX8jYRnbql https://open.spotify.com/track/4SX6Jr69psIHVYzFlcvWAJ (Chart by Dashy)
 344 - Adventurous Legend of Hilled Amethyst : OfficialAz3 - https://youtube.com/@OfficialAz3 (Chart by IID)
 345 - Nightmares destroy you, The field of dreams forgotten, We shall help you sleep. - Dreamseeker Paku : Catonieca - https://www.youtube.com/@CatoniecaCH (Chart by YSTAR-T)
 346 - Lies of M : MoushiKomi (Chart by Makotora)
 347 - INDISTINCTMAGIC : Frateloz - https://youtube.com/@frateloz0 (Chart by YSTAR-T)
+348 - 残響 -Reverberation- -optk edit- : Autezz vs Novielle - https://autezz.carrd.co/ https://youtube.com/@autezz https://youtube.com/@novielle_dtm (Chart by bol)
 
 350 - 雪色ワンダーランド : 31Komi (Chart by DiamondN1nja and Dashy)
 
@@ -373,11 +374,12 @@ All OpenTaiko songs, to be used with the OpenTaiko Hub
 370 - Haunting the Voltmix (OpTk Edit) : NPChelsea - https://noisegrindprincesschelsea.bandcamp.com/ (Chart by DiamondN1nja and sadkay)
 371 - Dayglass [lite.] : ferretdot - https://soundcloud.com/ferretdot/dayglass-lite (Chart by YSTAR-T)
 372 - SERαPHIUM ΣYMPHONIX : Autezz vs. MelodicMaven - https://youtube.com/@autezz https://youtube.com/@melodicmaven2025 (Chart by YSTAR-T and DiamondN1nja)
-
+373 - Fleshpunk (OpenTaiko Edit) : DawMii - https://www.youtube.com/@DawMiiMusic (Chart by Komi and DiamondN1nja)
 374 - Pathetic Mouse : Tatsuoto - https://soundcloud.com/panasonic-cat (Chart by YSTAR-T)
 375 - Subwoofer Carnival : Limefruit.ラィフル〜 - https://www.instagram.com/limefruit_1003s?stkn=dW04NXRzdWx0ejA1 https://youtube.com/@limefruit1234?si=4o62Y6sa7KW91fEP (Chart by bol)
 
 377 - 100 Carat Smoke Point : BilliumMoto - https://soundcloud.com/billiummoto (Chart by Komi and AsPho)
+378 - INFILTRATION!! (Game Ver.) : SMA11OWL & XensTral - https://www.youtube.com/@SMA11OWLMUSIC (Chart by bol)
 
 381 - NEP0：10RUPTIVEブロカント : OPTK-HQ=CHANNEL5187 respects to BeaniCraft (Chart by OPTK-HQ)
 382 - NEP0：TERMINALD14Lアルテミス : OPTK-HQ=CHANNEL0117 (Chart by OPTK-HQ)

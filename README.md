@@ -335,7 +335,7 @@ All OpenTaiko songs, to be used with the OpenTaiko Hub
 331 - pikopiko☆parade : tony feat. Hatsune Miku - https://www.youtube.com/@tonytonychopper999 (Chart by DiamondN1nja)
 332 - cat and the bleep-machine : gentu - https://www.youtube.com/@gentu (Chart by Colin)
 333 - MTG IMPACTA : OpenTaiko Sound Team "Makotora" - https://kingmakotora.bandcamp.com (Chart by Makotora and Komi)
-
+334 - Au Café das Favelas : MoushiKomi (Chart by bol and Komi)
 335 - Midsummer Midnight : Bit Lie - https://www.youtube.com/@bit_lie_1024 (Chart by sadkay and YSTAR-T)
 336 - BERRY FEVER : tony feat. Hatsune Miku - https://www.youtube.com/@tonytonychopper999 (Chart by Komi)
 337 - ELEDREAM : tony feat. Hatsune Miku - https://www.youtube.com/@tonytonychopper999 (Chart by せきあき)

@@ -9568,6 +9568,41 @@
         "chartHoFRanks": {}
     },
     {
+        "uniqueId": "auCAFDASfaVElasmoUShikOMI",
+        "tjaFolderPath": "08 OpenTaiko Chapter VIII\\334 - Au Cafe das Favelas",
+        "tjaFilesPath": [
+            "08 OpenTaiko Chapter VIII\\334 - Au Cafe das Favelas\\cafebrazil.ogg",
+            "08 OpenTaiko Chapter VIII\\334 - Au Cafe das Favelas\\cafebrazil.tja",
+            "08 OpenTaiko Chapter VIII\\334 - Au Cafe das Favelas\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
+        "tjaMD5": "57524df068ebc90831f42f0a882152ab",
+        "chartSize": 2.196,
+        "chartTitle": "Au Caf\u00e9 das Favelas",
+        "chartTitles": {},
+        "chartSubtitle": "MoushiKomi",
+        "chartSubtitles": {
+            "JA": "\u7533\u3057\u30b3\u30df"
+        },
+        "chartDifficulties": {
+            "Edit": 9.1,
+            "Oni": 6,
+            "Hard": 5,
+            "Normal": 4,
+            "Easy": 2
+        },
+        "chartMakers": {
+            "Edit": "Komi",
+            "Oni": "bol",
+            "Hard": "Komi",
+            "Normal": "Komi",
+            "Easy": "Komi"
+        },
+        "chartAudioFilePath": "preview\\auCAFDASfaVElasmoUShikOMI.ogg",
+        "chartJacketFilePath": null,
+        "chartHoFRanks": {}
+    },
+    {
         "uniqueId": "midSUmMErMiDNighTGAmecuTbITLIE",
         "tjaFolderPath": "08 OpenTaiko Chapter VIII\\335 - Midsummer Midnight",
         "tjaFilesPath": [

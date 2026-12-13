@@ -1,0 +1,43 @@
+{
+	"title": "初段",
+	"subtitle": "OpenTaiko 2026 Shodan",
+	"level": 6,
+	"dan_tick": 1,
+	"dan_tick_color": [161, 157, 148],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [90, 95]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [82, 88]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [30, 20]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [155, 167]
+		}
+	],
+	"charts": [
+		{
+			"id": "auCAFDASfaVElasmoUShikOMI",
+			"difficulty": "oni"
+		},
+		{
+			"id": "4eLiSeMaKOToRA",
+			"difficulty": "hard"
+		},
+		{
+			"id": "ReiteRaTionNUlLENdoFsYSTem",
+			"difficulty": "oni"
+		}
+	]
+}

@@ -1,0 +1,11 @@
+{
+	"hidden_index": 1,
+	"rarity": "Uncommon",
+	"condition": "andcomb",
+	"type": "me",
+	"values": [],
+	"references": [
+		"{\"condition\":\"sg\",\"type\":\"me\",\"values\":[8,2],\"references\":[\"Dashy's Secrets\"]}",
+		"{\"condition\":\"sc\",\"type\":\"me\",\"values\":[8,2],\"references\":[\"Dashy\"]}"
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"title": "三級",
+	"subtitle": "OpenTaiko 2026 3rd Kyuu",
+	"level": 5,
+	"dan_tick": 0,
+	"dan_tick_color": [218, 109, 66],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [84, 92]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [76, 83]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [60, 40]
+		}
+	],
+	"charts": [
+		{
+			"id": "TArAOffIciAlAZ3",
+			"difficulty": "hard"
+		},
+		{
+			"id": "sNoWcoLoredWOnderLANd31koMi",
+			"difficulty": "hard"
+		},
+		{
+			"id": "DReaMscapemAKOtOrA",
+			"difficulty": "hard"
+		}
+	]
+}

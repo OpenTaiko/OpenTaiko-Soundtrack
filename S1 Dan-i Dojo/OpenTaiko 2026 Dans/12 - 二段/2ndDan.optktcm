@@ -1,0 +1,43 @@
+{
+	"title": "二段",
+	"subtitle": "OpenTaiko 2026 2nd Dan",
+	"level": 7,
+	"dan_tick": 1,
+	"dan_tick_color": [161, 157, 148],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [92, 96]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [84, 89]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [28, 19]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [145, 162]
+		}
+	],
+	"charts": [
+		{
+			"id": "PIKopIkoPArADETonYFeATHAtSuNEMiKu",
+			"difficulty": "edit"
+		},
+		{
+			"id": "sparkleonDiscoholic2026",
+			"difficulty": "oni"
+		},
+		{
+			"id": "changeyourminddogthingmusicfeatlukacolinchartdogthingiscolinandcoliniswhochartedthis",
+			"difficulty": "oni"
+		}
+	]
+}

@@ -1,0 +1,33 @@
+{
+	"title": "八級",
+	"subtitle": "OpenTaiko 2026 8th Kyuu",
+	"level": 2,
+	"dan_tick": 0,
+	"dan_tick_color": [231, 207, 180],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [74, 87]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [76, 83]
+		}
+	],
+	"charts": [
+		{
+			"id": "cocoabreakTOASTIVERNotTrappedPassion2026",
+			"difficulty": "easy"
+		},
+		{
+			"id": "RevivalofAwITHEredTREETaIchENko",
+			"difficulty": "easy"
+		},
+		{
+			"id": "BLACKDIAMONDtd",
+			"difficulty": "easy"
+		}
+	]
+}

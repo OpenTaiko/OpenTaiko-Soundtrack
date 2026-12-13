@@ -1,0 +1,33 @@
+{
+	"title": "初級",
+	"subtitle": "OpenTaiko 2026 Tenth Kyuu",
+	"level": 1,
+	"dan_tick": 0,
+	"dan_tick_color": [231, 207, 180],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [70, 85]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [72, 81]
+		}
+	],
+	"charts": [
+		{
+			"id": "HEarTsiNmoTioNgaMEEditMAKoTOrA",
+			"difficulty": "easy"
+		},
+		{
+			"id": "iflIfEwEreaLOopCoLinmCGUIREfTHaTSUNEMIkU",
+			"difficulty": "easy"
+		},
+		{
+			"id": "dOlPHinDiaMONDRaCewAYbAByZIONov",
+			"difficulty": "easy"
+		}
+	]
+}

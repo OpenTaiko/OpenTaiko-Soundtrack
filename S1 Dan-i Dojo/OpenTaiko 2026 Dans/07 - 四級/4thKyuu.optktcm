@@ -1,0 +1,38 @@
+{
+	"title": "四級",
+	"subtitle": "OpenTaiko 2026 4th Kyuu",
+	"level": 4,
+	"dan_tick": 0,
+	"dan_tick_color": [218, 109, 66],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [82, 91]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [74, 82]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [70, 45]
+		}
+	],
+	"charts": [
+		{
+			"id": "weathergirlcolinchart",
+			"difficulty": "hard"
+		},
+		{
+			"id": "frenzYfEveRmAKOTOrA",
+			"difficulty": "hard"
+		},
+		{
+			"id": "OpTkCh4NostalgicMagic",
+			"difficulty": "hard"
+		}
+	]
+}

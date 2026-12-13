@@ -1,0 +1,43 @@
+{
+	"title": "三段",
+	"subtitle": "OpenTaiko 2026 3rd Dan",
+	"level": 8.1,
+	"dan_tick": 1,
+	"dan_tick_color": [181, 166, 66],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [94, 97]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [86, 90]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [26, 17]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [139, 148]
+		}
+	],
+	"charts": [
+		{
+			"id": "BERryfeVeRToNyfEaTHatSunEmikU",
+			"difficulty": "oni"
+		},
+		{
+			"id": "CONTINuINgHEarTTOnefEAThaTsUnemIku",
+			"difficulty": "oni"
+		},
+		{
+			"id": "catandthebleepmachinecolinchartmeeeeoooowww",
+			"difficulty": "oni"
+		}
+	]
+}

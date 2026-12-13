@@ -1,0 +1,43 @@
+{
+	"title": "六段",
+	"subtitle": "OpenTaiko 2026 6th Dan",
+	"level": 8.8,
+	"dan_tick": 2,
+	"dan_tick_color": [184, 115, 51],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [98, 99]
+		},
+		{
+			"type": "jg",
+			"range": "less",
+			"value": [350, 305]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [20, 10]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [335, 341]
+		}
+	],
+	"charts": [
+		{
+			"id": "fleSHPUnkOPENtAiKoEditDAwMII",
+			"difficulty": "oni"
+		},
+		{
+			"id": "aCAdeNCEOfTheLOTUsESfrAnKLeANklEs",
+			"difficulty": "oni"
+		},
+		{
+			"id": "quEenOFDESTRUcTIONZqR",
+			"difficulty": "hard"
+		}
+	]
+}

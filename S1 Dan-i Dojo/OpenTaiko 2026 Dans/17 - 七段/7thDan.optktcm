@@ -1,0 +1,43 @@
+{
+	"title": "七段",
+	"subtitle": "OpenTaiko 2026 7th Dan",
+	"level": 9.3,
+	"dan_tick": 2,
+	"dan_tick_color": [168, 195, 188],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [99, 100]
+		},
+		{
+			"type": "jg",
+			"range": "less",
+			"value": [320, 237]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [16, 8]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [129, 137]
+		}
+	],
+	"charts": [
+		{
+			"id": "GaLaxYFaLLtAichEnkO",
+			"difficulty": "oni"
+		},
+		{
+			"id": "MoUNtainkInGmAkOtora",
+			"difficulty": "edit"
+		},
+		{
+			"id": "LOvEtOnIGHThexAcUBe",
+			"difficulty": "oni"
+		}
+	]
+}

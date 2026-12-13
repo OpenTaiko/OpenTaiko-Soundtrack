@@ -1,0 +1,38 @@
+{
+	"title": "二級",
+	"subtitle": "OpenTaiko 2026 2nd Kyuu",
+	"level": 6,
+	"dan_tick": 0,
+	"dan_tick_color": [218, 109, 66],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [86, 93]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [78, 84]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [50, 35]
+		}
+	],
+	"charts": [
+		{
+			"id": "NiGhTmARESdEstROyyOutHeFIeLdOFdREamsforgOtTeNWeSHallHelPYOuSleepdreaMseEKErpakUCatOnIEca",
+			"difficulty": "hard"
+		},
+		{
+			"id": "hYpERsUrfaCEGrIgOrIPoinCar",
+			"difficulty": "hard"
+		},
+		{
+			"id": "ch6kodoku",
+			"difficulty": "hard"
+		}
+	]
+}

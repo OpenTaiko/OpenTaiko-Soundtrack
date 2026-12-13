@@ -14931,6 +14931,7 @@
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA2. Gaiden - Komi's OpenTaiko Favorites\\Scarlet Mirage.ogg",
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA2. Gaiden - Komi's OpenTaiko Favorites\\Scarlet Soul.ogg",
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA2. Gaiden - Komi's OpenTaiko Favorites\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA2. Gaiden - Komi's OpenTaiko Favorites\\Unlock.json",
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA2. Gaiden - Komi's OpenTaiko Favorites\\Vanaheimr.ogg"
         ],
         "tjaGenreFolder": "GA. OpenTaiko Team Favorites",
@@ -14968,11 +14969,12 @@
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB88. Gaiden - 888 Medley Challenge - Sweet\\stars.ogg",
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB88. Gaiden - 888 Medley Challenge - Sweet\\story.ogg",
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB88. Gaiden - 888 Medley Challenge - Sweet\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB88. Gaiden - 888 Medley Challenge - Sweet\\Unlock.json",
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB88. Gaiden - 888 Medley Challenge - Sweet\\when.ogg"
         ],
         "tjaGenreFolder": "GB. Artist Fanatic",
         "tjaMD5": "5316b348dab138491b317f1e4c041c1f",
-        "chartSize": 22.335,
+        "chartSize": 22.336,
         "chartTitle": "\u5916\u4f1d",
         "chartTitles": {
             "JA": "\u5916\u4f1d",
@@ -15006,6 +15008,7 @@
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB888. Gaiden - 888 Medley Challenge - Spicy\\stars.ogg",
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB888. Gaiden - 888 Medley Challenge - Spicy\\story.ogg",
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB888. Gaiden - 888 Medley Challenge - Spicy\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB888. Gaiden - 888 Medley Challenge - Spicy\\Unlock.json",
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB888. Gaiden - 888 Medley Challenge - Spicy\\when.ogg"
         ],
         "tjaGenreFolder": "GB. Artist Fanatic",
@@ -15039,11 +15042,12 @@
             "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\23 - \u8d85\u4eba\\2.ogg",
             "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\23 - \u8d85\u4eba\\3.ogg",
             "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\23 - \u8d85\u4eba\\Choujin.tja",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\23 - \u8d85\u4eba\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\23 - \u8d85\u4eba\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\23 - \u8d85\u4eba\\Unlock.json"
         ],
         "tjaGenreFolder": "OpenTaiko 2024 Dans",
         "tjaMD5": "a48a8f57264ba5801ce95b1b1a6cfc8e",
-        "chartSize": 7.651,
+        "chartSize": 7.652,
         "chartTitle": "<c.#ffd700>\u8d85\u4eba</c>",
         "chartTitles": {},
         "chartSubtitle": "OpenTaiko 2024 Choujin",
@@ -15072,7 +15076,8 @@
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC08. Gaiden - Komi No.3 - Komi's New Crazy Hard Gauntlet\\8.ogg",
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC08. Gaiden - Komi No.3 - Komi's New Crazy Hard Gauntlet\\9.ogg",
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC08. Gaiden - Komi No.3 - Komi's New Crazy Hard Gauntlet\\Gaiden.tja",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC08. Gaiden - Komi No.3 - Komi's New Crazy Hard Gauntlet\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC08. Gaiden - Komi No.3 - Komi's New Crazy Hard Gauntlet\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC08. Gaiden - Komi No.3 - Komi's New Crazy Hard Gauntlet\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "b7c427245c3658a4e4ff4f743ad9ccc6",
@@ -15244,6 +15249,34 @@
         "chartHoFRanks": {}
     },
     {
+        "uniqueId": "optk2026dan20",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\20 - \u5341\u6bb5",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\20 - \u5341\u6bb5\\1.ogg",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\20 - \u5341\u6bb5\\10thDan.tja",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\20 - \u5341\u6bb5\\2.ogg",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\20 - \u5341\u6bb5\\3.ogg",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\20 - \u5341\u6bb5\\boss.webm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\20 - \u5341\u6bb5\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "71d727d03b74b8257215497ec223eeb8",
+        "chartSize": 15.936,
+        "chartTitle": "\u5341\u6bb5",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 10th Dan",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 10.3
+        },
+        "chartMakers": {
+            "Dan": ""
+        },
+        "chartAudioFilePath": "preview\\optk2026dan20.ogg",
+        "chartJacketFilePath": null,
+        "chartHoFRanks": {}
+    },
+    {
         "uniqueId": "tower16tttretfgdgfdgs",
         "tjaFolderPath": "S2 Taiko Towers\\01 - Sweet\\TSW01 - OpTk Tower 1",
         "tjaFilesPath": [
@@ -15279,11 +15312,12 @@
             "S2 Taiko Towers\\01 - Sweet\\TSW05 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\PYRAMID.ogg",
             "S2 Taiko Towers\\01 - Sweet\\TSW05 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\PYRAMID.png",
             "S2 Taiko Towers\\01 - Sweet\\TSW05 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\PYRAMID.tja",
-            "S2 Taiko Towers\\01 - Sweet\\TSW05 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\uniqueID.json"
+            "S2 Taiko Towers\\01 - Sweet\\TSW05 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW05 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\Unlock.json"
         ],
         "tjaGenreFolder": "01 - Sweet",
         "tjaMD5": "2894b699016f5d87a3f521e7f8ba5dd1",
-        "chartSize": 6.326,
+        "chartSize": 6.327,
         "chartTitle": "PYR\u0394MiD (\u03a3XT\u03a3ND MiX)",
         "chartTitles": {},
         "chartSubtitle": "TFD500",
@@ -15303,6 +15337,7 @@
         "tjaFolderPath": "S2 Taiko Towers\\01 - Sweet\\TSW08 - Until the sky turns black",
         "tjaFilesPath": [
             "S2 Taiko Towers\\01 - Sweet\\TSW08 - Until the sky turns black\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW08 - Until the sky turns black\\Unlock.json",
             "S2 Taiko Towers\\01 - Sweet\\TSW08 - Until the sky turns black\\until.ogg",
             "S2 Taiko Towers\\01 - Sweet\\TSW08 - Until the sky turns black\\until.png",
             "S2 Taiko Towers\\01 - Sweet\\TSW08 - Until the sky turns black\\until.tja",
@@ -15336,7 +15371,8 @@
             "S2 Taiko Towers\\01 - Sweet\\TSW11 - TOKYO RHYTHM No.524\\tokyo.ogg",
             "S2 Taiko Towers\\01 - Sweet\\TSW11 - TOKYO RHYTHM No.524\\tokyo.png",
             "S2 Taiko Towers\\01 - Sweet\\TSW11 - TOKYO RHYTHM No.524\\tokyo.tja",
-            "S2 Taiko Towers\\01 - Sweet\\TSW11 - TOKYO RHYTHM No.524\\uniqueID.json"
+            "S2 Taiko Towers\\01 - Sweet\\TSW11 - TOKYO RHYTHM No.524\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW11 - TOKYO RHYTHM No.524\\Unlock.json"
         ],
         "tjaGenreFolder": "01 - Sweet",
         "tjaMD5": "2d88f04cfd6de08a9de2a0a09ba79975",
@@ -15366,11 +15402,12 @@
             "S2 Taiko Towers\\01 - Sweet\\TSW13 - Solaris\\Solaris.jpg",
             "S2 Taiko Towers\\01 - Sweet\\TSW13 - Solaris\\Solaris.ogg",
             "S2 Taiko Towers\\01 - Sweet\\TSW13 - Solaris\\Solaris.tja",
-            "S2 Taiko Towers\\01 - Sweet\\TSW13 - Solaris\\uniqueID.json"
+            "S2 Taiko Towers\\01 - Sweet\\TSW13 - Solaris\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW13 - Solaris\\Unlock.json"
         ],
         "tjaGenreFolder": "01 - Sweet",
         "tjaMD5": "56864747f25c0a6d1a70759cd7674308",
-        "chartSize": 4.081,
+        "chartSize": 4.082,
         "chartTitle": "Solaris: Tempo Doesn't Exist",
         "chartTitles": {},
         "chartSubtitle": "Catonieca",
@@ -15391,7 +15428,8 @@
         "tjaFilesPath": [
             "S2 Taiko Towers\\01 - Sweet\\TSW14 - Geometry Anomaly\\Geometric Anomaly.ogg",
             "S2 Taiko Towers\\01 - Sweet\\TSW14 - Geometry Anomaly\\Geometric Anomaly.tja",
-            "S2 Taiko Towers\\01 - Sweet\\TSW14 - Geometry Anomaly\\uniqueID.json"
+            "S2 Taiko Towers\\01 - Sweet\\TSW14 - Geometry Anomaly\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW14 - Geometry Anomaly\\Unlock.json"
         ],
         "tjaGenreFolder": "01 - Sweet",
         "tjaMD5": "8643abc1a0d823c8ec7484dcef4a46f6",
@@ -15444,6 +15482,7 @@
         "tjaFolderPath": "S2 Taiko Towers\\02 - Spicy\\TSP08 - Until the sky turns black",
         "tjaFilesPath": [
             "S2 Taiko Towers\\02 - Spicy\\TSP08 - Until the sky turns black\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP08 - Until the sky turns black\\Unlock.json",
             "S2 Taiko Towers\\02 - Spicy\\TSP08 - Until the sky turns black\\until.ogg",
             "S2 Taiko Towers\\02 - Spicy\\TSP08 - Until the sky turns black\\until.png",
             "S2 Taiko Towers\\02 - Spicy\\TSP08 - Until the sky turns black\\until.tja",
@@ -15477,11 +15516,12 @@
             "S2 Taiko Towers\\02 - Spicy\\TSP09 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\PYRAMID.ogg",
             "S2 Taiko Towers\\02 - Spicy\\TSP09 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\PYRAMID.png",
             "S2 Taiko Towers\\02 - Spicy\\TSP09 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\PYRAMID.tja",
-            "S2 Taiko Towers\\02 - Spicy\\TSP09 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\uniqueID.json"
+            "S2 Taiko Towers\\02 - Spicy\\TSP09 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP09 - PYR\u0394MiD (\u03a3XT\u03a3ND MiX)\\Unlock.json"
         ],
         "tjaGenreFolder": "02 - Spicy",
         "tjaMD5": "2bf6b67163013e77ece5cafc064315d8",
-        "chartSize": 6.328,
+        "chartSize": 6.329,
         "chartTitle": "PYR\u0394MiD (\u03a3XT\u03a3ND MiX)",
         "chartTitles": {},
         "chartSubtitle": "TFD500",
@@ -15503,7 +15543,8 @@
             "S2 Taiko Towers\\02 - Spicy\\TSP11 - TOKYO RHYTHM No.524\\tokyo.ogg",
             "S2 Taiko Towers\\02 - Spicy\\TSP11 - TOKYO RHYTHM No.524\\tokyo.png",
             "S2 Taiko Towers\\02 - Spicy\\TSP11 - TOKYO RHYTHM No.524\\tokyo.tja",
-            "S2 Taiko Towers\\02 - Spicy\\TSP11 - TOKYO RHYTHM No.524\\uniqueID.json"
+            "S2 Taiko Towers\\02 - Spicy\\TSP11 - TOKYO RHYTHM No.524\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP11 - TOKYO RHYTHM No.524\\Unlock.json"
         ],
         "tjaGenreFolder": "02 - Spicy",
         "tjaMD5": "4e771bfc4ab5c0ab32a36134f6d21a3f",
@@ -15533,11 +15574,12 @@
             "S2 Taiko Towers\\02 - Spicy\\TSP13 - Solaris\\Solaris.jpg",
             "S2 Taiko Towers\\02 - Spicy\\TSP13 - Solaris\\Solaris.ogg",
             "S2 Taiko Towers\\02 - Spicy\\TSP13 - Solaris\\Solaris.tja",
-            "S2 Taiko Towers\\02 - Spicy\\TSP13 - Solaris\\uniqueID.json"
+            "S2 Taiko Towers\\02 - Spicy\\TSP13 - Solaris\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP13 - Solaris\\Unlock.json"
         ],
         "tjaGenreFolder": "02 - Spicy",
         "tjaMD5": "33bc7062e809b165fa84650e67f5db32",
-        "chartSize": 4.082,
+        "chartSize": 4.083,
         "chartTitle": "Solaris: Tempo Doesn't Exist",
         "chartTitles": {},
         "chartSubtitle": "Catonieca",
@@ -15558,7 +15600,8 @@
         "tjaFilesPath": [
             "S2 Taiko Towers\\02 - Spicy\\TSP14 - Geometry Anomaly\\Geometric Anomaly.ogg",
             "S2 Taiko Towers\\02 - Spicy\\TSP14 - Geometry Anomaly\\Geometric Anomaly.tja",
-            "S2 Taiko Towers\\02 - Spicy\\TSP14 - Geometry Anomaly\\uniqueID.json"
+            "S2 Taiko Towers\\02 - Spicy\\TSP14 - Geometry Anomaly\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP14 - Geometry Anomaly\\Unlock.json"
         ],
         "tjaGenreFolder": "02 - Spicy",
         "tjaMD5": "d3d08aa16dadd93ca80444326202f497",
@@ -16573,7 +16616,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\21. Kurouto",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\21. Kurouto\\Kurouto.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\21. Kurouto\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\21. Kurouto\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\21. Kurouto\\Unlock.json"
         ],
         "tjaGenreFolder": "OpenTaiko 2023 Dans",
         "tjaMD5": "b8a02cb0095993226d0a0df3177afbe7",
@@ -16603,7 +16647,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\22. Meijin",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\22. Meijin\\Meijin.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\22. Meijin\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\22. Meijin\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\22. Meijin\\Unlock.json"
         ],
         "tjaGenreFolder": "OpenTaiko 2023 Dans",
         "tjaMD5": "4018becaf5e921a7656b31e812a04186",
@@ -16633,7 +16678,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\23. Choujin",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\23. Choujin\\Choujin.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\23. Choujin\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\23. Choujin\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\23. Choujin\\Unlock.json"
         ],
         "tjaGenreFolder": "OpenTaiko 2023 Dans",
         "tjaMD5": "df21e301ed700aa4f4b83e2b392cd8c7",
@@ -16663,7 +16709,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\24. Tatsujin",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\24. Tatsujin\\Tatsujin.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\24. Tatsujin\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\24. Tatsujin\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Dans\\24. Tatsujin\\Unlock.json"
         ],
         "tjaGenreFolder": "OpenTaiko 2023 Dans",
         "tjaMD5": "691a9fe1e0210dac45a9d997e3a8588e",
@@ -16694,7 +16741,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA0. Gaiden - Dragon's OpenTaiko Favorites",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA0. Gaiden - Dragon's OpenTaiko Favorites\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA0. Gaiden - Dragon's OpenTaiko Favorites\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA0. Gaiden - Dragon's OpenTaiko Favorites\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA0. Gaiden - Dragon's OpenTaiko Favorites\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. OpenTaiko Team Favorites",
         "tjaMD5": "3f7d46a3061b2671c9f11b546e3da22d",
@@ -16728,7 +16776,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA1. Gaiden - Dashy's OpenTaiko Favorites",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA1. Gaiden - Dashy's OpenTaiko Favorites\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA1. Gaiden - Dashy's OpenTaiko Favorites\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA1. Gaiden - Dashy's OpenTaiko Favorites\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA1. Gaiden - Dashy's OpenTaiko Favorites\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. OpenTaiko Team Favorites",
         "tjaMD5": "fe05004fa636d07da36558f67a9699c5",
@@ -16762,7 +16811,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA3. Gaiden - Bol's OpenTaiko Favorites",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA3. Gaiden - Bol's OpenTaiko Favorites\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA3. Gaiden - Bol's OpenTaiko Favorites\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA3. Gaiden - Bol's OpenTaiko Favorites\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA3. Gaiden - Bol's OpenTaiko Favorites\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. OpenTaiko Team Favorites",
         "tjaMD5": "17cd1d586fb4915e5218de9e115904ab",
@@ -16796,7 +16846,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA4. Gaiden - Takkkom's OpenTaiko Favorites",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA4. Gaiden - Takkkom's OpenTaiko Favorites\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA4. Gaiden - Takkkom's OpenTaiko Favorites\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA4. Gaiden - Takkkom's OpenTaiko Favorites\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA4. Gaiden - Takkkom's OpenTaiko Favorites\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. OpenTaiko Team Favorites",
         "tjaMD5": "360b4ea64a76757e24e9ac32b4b27484",
@@ -16830,7 +16881,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA5. Gaiden - H5's OpenTaiko Favorites",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA5. Gaiden - H5's OpenTaiko Favorites\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA5. Gaiden - H5's OpenTaiko Favorites\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA5. Gaiden - H5's OpenTaiko Favorites\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GA. OpenTaiko Team Favorites\\GA5. Gaiden - H5's OpenTaiko Favorites\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. OpenTaiko Team Favorites",
         "tjaMD5": "d7db17fed0df7a9fa9736eb60bece9b7",
@@ -16864,7 +16916,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB0. Gaiden - DeBisco's Mix",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB0. Gaiden - DeBisco's Mix\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB0. Gaiden - DeBisco's Mix\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB0. Gaiden - DeBisco's Mix\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB0. Gaiden - DeBisco's Mix\\Unlock.json"
         ],
         "tjaGenreFolder": "GB. Artist Fanatic",
         "tjaMD5": "03a125aab83ba050d8939978117e7de6",
@@ -16898,7 +16951,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB1. Gaiden - Sukima Altera's Mix",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB1. Gaiden - Sukima Altera's Mix\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB1. Gaiden - Sukima Altera's Mix\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB1. Gaiden - Sukima Altera's Mix\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB1. Gaiden - Sukima Altera's Mix\\Unlock.json"
         ],
         "tjaGenreFolder": "GB. Artist Fanatic",
         "tjaMD5": "41bbd6f7a2a6f47dbae89808d4361261",
@@ -16932,7 +16986,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB2. Gaiden - Yonokid's Mix",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB2. Gaiden - Yonokid's Mix\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB2. Gaiden - Yonokid's Mix\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB2. Gaiden - Yonokid's Mix\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB2. Gaiden - Yonokid's Mix\\Unlock.json"
         ],
         "tjaGenreFolder": "GB. Artist Fanatic",
         "tjaMD5": "64d22e6fc78f9f36a49244bff2f72bf0",
@@ -16966,7 +17021,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB3. Gaiden - Makotora's Mix",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB3. Gaiden - Makotora's Mix\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB3. Gaiden - Makotora's Mix\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB3. Gaiden - Makotora's Mix\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB3. Gaiden - Makotora's Mix\\Unlock.json"
         ],
         "tjaGenreFolder": "GB. Artist Fanatic",
         "tjaMD5": "a65d1a40518d6129b683881657863452",
@@ -17000,7 +17056,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB4. Gaiden - TFD500's Mix",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB4. Gaiden - TFD500's Mix\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB4. Gaiden - TFD500's Mix\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB4. Gaiden - TFD500's Mix\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB4. Gaiden - TFD500's Mix\\Unlock.json"
         ],
         "tjaGenreFolder": "GB. Artist Fanatic",
         "tjaMD5": "358a3987639b5666d102dfd7d3b60741",
@@ -17034,7 +17091,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB5. Gaiden - H5's Mix",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB5. Gaiden - H5's Mix\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB5. Gaiden - H5's Mix\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB5. Gaiden - H5's Mix\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB5. Gaiden - H5's Mix\\Unlock.json"
         ],
         "tjaGenreFolder": "GB. Artist Fanatic",
         "tjaMD5": "4e6328fe77975fd40e7d59428f5dfc21",
@@ -17068,7 +17126,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB6. Gaiden - Taichenko's Mix",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB6. Gaiden - Taichenko's Mix\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB6. Gaiden - Taichenko's Mix\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB6. Gaiden - Taichenko's Mix\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB6. Gaiden - Taichenko's Mix\\Unlock.json"
         ],
         "tjaGenreFolder": "GB. Artist Fanatic",
         "tjaMD5": "270b36b9152994bc9d96916457000e14",
@@ -17102,7 +17161,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB7. Gaiden - Cusi's Mix",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB7. Gaiden - Cusi's Mix\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB7. Gaiden - Cusi's Mix\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB7. Gaiden - Cusi's Mix\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB7. Gaiden - Cusi's Mix\\Unlock.json"
         ],
         "tjaGenreFolder": "GB. Artist Fanatic",
         "tjaMD5": "41ab45c0ebbbe956816a4fac8631f8bd",
@@ -17136,7 +17196,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB8. Gaiden - SiLiS's Mix",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB8. Gaiden - SiLiS's Mix\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB8. Gaiden - SiLiS's Mix\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB8. Gaiden - SiLiS's Mix\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2023 Gaidens\\GB. Artist Fanatic\\GB8. Gaiden - SiLiS's Mix\\Unlock.json"
         ],
         "tjaGenreFolder": "GB. Artist Fanatic",
         "tjaMD5": "1898fe3117f52c25d74dd34fe5016c97",
@@ -17460,7 +17521,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\21 - \u7384\u4eba",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\21 - \u7384\u4eba\\Kurouto.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\21 - \u7384\u4eba\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\21 - \u7384\u4eba\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\21 - \u7384\u4eba\\Unlock.json"
         ],
         "tjaGenreFolder": "OpenTaiko 2024 Dans",
         "tjaMD5": "abf3de3eb6ff010ff63503e47c632ff0",
@@ -17489,7 +17551,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\22 - \u540d\u4eba",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\22 - \u540d\u4eba\\Meijin.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\22 - \u540d\u4eba\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\22 - \u540d\u4eba\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\22 - \u540d\u4eba\\Unlock.json"
         ],
         "tjaGenreFolder": "OpenTaiko 2024 Dans",
         "tjaMD5": "b7c20dbc31097cc3c40e0e5c8fd74d3a",
@@ -17518,7 +17581,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\24 - \u9054\u4eba",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\24 - \u9054\u4eba\\Tatsujin.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\24 - \u9054\u4eba\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\24 - \u9054\u4eba\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Dans\\24 - \u9054\u4eba\\Unlock.json"
         ],
         "tjaGenreFolder": "OpenTaiko 2024 Dans",
         "tjaMD5": "90bcc2eaa61fa1aefb13a163c0e9d6b4",
@@ -17547,7 +17611,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC00. Gaiden - bol No.1 - this is only the beginning",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC00. Gaiden - bol No.1 - this is only the beginning\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC00. Gaiden - bol No.1 - this is only the beginning\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC00. Gaiden - bol No.1 - this is only the beginning\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC00. Gaiden - bol No.1 - this is only the beginning\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "87b52ef9560c0cf4db7e2303589a7dc5",
@@ -17576,7 +17641,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC01. Gaiden - bol No.2 - time to recall your skills",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC01. Gaiden - bol No.2 - time to recall your skills\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC01. Gaiden - bol No.2 - time to recall your skills\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC01. Gaiden - bol No.2 - time to recall your skills\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC01. Gaiden - bol No.2 - time to recall your skills\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "21594b94bba05126b8d30203ea16242a",
@@ -17605,7 +17671,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC02. Gaiden - DiamondN1nja No.1 - Singing Practice with Aoi!",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC02. Gaiden - DiamondN1nja No.1 - Singing Practice with Aoi!\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC02. Gaiden - DiamondN1nja No.1 - Singing Practice with Aoi!\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC02. Gaiden - DiamondN1nja No.1 - Singing Practice with Aoi!\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC02. Gaiden - DiamondN1nja No.1 - Singing Practice with Aoi!\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "584c99001edf289f2be45acc07af6f85",
@@ -17634,7 +17701,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC03. Gaiden - DragonRatTiger No.1 - Neko Festival! (Sweet)",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC03. Gaiden - DragonRatTiger No.1 - Neko Festival! (Sweet)\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC03. Gaiden - DragonRatTiger No.1 - Neko Festival! (Sweet)\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC03. Gaiden - DragonRatTiger No.1 - Neko Festival! (Sweet)\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC03. Gaiden - DragonRatTiger No.1 - Neko Festival! (Sweet)\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "4ceee3baf2f9786e490ccd484bfb0b74",
@@ -17667,7 +17735,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC04. Gaiden - DragonRatTiger No.2 - Neko Festival! (Spicy)",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC04. Gaiden - DragonRatTiger No.2 - Neko Festival! (Spicy)\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC04. Gaiden - DragonRatTiger No.2 - Neko Festival! (Spicy)\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC04. Gaiden - DragonRatTiger No.2 - Neko Festival! (Spicy)\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC04. Gaiden - DragonRatTiger No.2 - Neko Festival! (Spicy)\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "a2e52e1f2c66e6f9e62248e4b856eb4b",
@@ -17700,7 +17769,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC05. Gaiden - DragonRatTiger No.3 - Oops, all pipie!",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC05. Gaiden - DragonRatTiger No.3 - Oops, all pipie!\\pipie.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC05. Gaiden - DragonRatTiger No.3 - Oops, all pipie!\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC05. Gaiden - DragonRatTiger No.3 - Oops, all pipie!\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC05. Gaiden - DragonRatTiger No.3 - Oops, all pipie!\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "619fc4bd150453127d85776353794228",
@@ -17727,7 +17797,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC06. Gaiden - Komi No.1 - Komi's New Crazy Easy Gauntlet",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC06. Gaiden - Komi No.1 - Komi's New Crazy Easy Gauntlet\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC06. Gaiden - Komi No.1 - Komi's New Crazy Easy Gauntlet\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC06. Gaiden - Komi No.1 - Komi's New Crazy Easy Gauntlet\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC06. Gaiden - Komi No.1 - Komi's New Crazy Easy Gauntlet\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "b20026816fb7b67bdf4c30e03ea56960",
@@ -17762,7 +17833,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC07. Gaiden - Komi No.2 - Komi's New Crazy Normal Gauntlet",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC07. Gaiden - Komi No.2 - Komi's New Crazy Normal Gauntlet\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC07. Gaiden - Komi No.2 - Komi's New Crazy Normal Gauntlet\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC07. Gaiden - Komi No.2 - Komi's New Crazy Normal Gauntlet\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC07. Gaiden - Komi No.2 - Komi's New Crazy Normal Gauntlet\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "6f3e0c7ce23c830e130bc43d51a9ac00",
@@ -17797,7 +17869,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC09. Gaiden - Makotora No.1 - Makotora's Cityscape Challenge!",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC09. Gaiden - Makotora No.1 - Makotora's Cityscape Challenge!\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC09. Gaiden - Makotora No.1 - Makotora's Cityscape Challenge!\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC09. Gaiden - Makotora No.1 - Makotora's Cityscape Challenge!\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC09. Gaiden - Makotora No.1 - Makotora's Cityscape Challenge!\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "8593a01ae2c2e81d66375cbc4e0d1266",
@@ -17828,7 +17901,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC10. Gaiden - sadkay No.1 - OpenTaiko Tenth Dan (sadkay Edition)",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC10. Gaiden - sadkay No.1 - OpenTaiko Tenth Dan (sadkay Edition)\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC10. Gaiden - sadkay No.1 - OpenTaiko Tenth Dan (sadkay Edition)\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC10. Gaiden - sadkay No.1 - OpenTaiko Tenth Dan (sadkay Edition)\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC10. Gaiden - sadkay No.1 - OpenTaiko Tenth Dan (sadkay Edition)\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "1676998432431e2e8cee3dc720642a06",
@@ -17857,7 +17931,8 @@
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC11. Gaiden - Ryuto No. 1 - Ryuto's Birthday Bash",
         "tjaFilesPath": [
             "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC11. Gaiden - Ryuto No. 1 - Ryuto's Birthday Bash\\Gaiden.optktcm",
-            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC11. Gaiden - Ryuto No. 1 - Ryuto's Birthday Bash\\uniqueID.json"
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC11. Gaiden - Ryuto No. 1 - Ryuto's Birthday Bash\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2024 Gaidens\\GA. Gaiden Salad\\GC11. Gaiden - Ryuto No. 1 - Ryuto's Birthday Bash\\Unlock.json"
         ],
         "tjaGenreFolder": "GA. Gaiden Salad",
         "tjaMD5": "819d0505e7da98d88c9d038cf406b635",
@@ -17949,6 +18024,557 @@
         "chartHoFRanks": {}
     },
     {
+        "uniqueId": "optk2026dan01",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\01 - \u521d\u7d1a",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\01 - \u521d\u7d1a\\10thKyuu.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\01 - \u521d\u7d1a\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "252ea3f4f239a9d528cdcefb1ab3a838",
+        "chartSize": 0.001,
+        "chartTitle": "\u521d\u7d1a",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 Tenth Kyuu",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 1
+        },
+        "chartMakers": {
+            "Dan": "Komi, Colin, Shoxk"
+        },
+        "chartAudioFilePath": "preview\\HEarTsiNmoTioNgaMEEditMAKoTOrA.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "HEarTsiNmoTioNgaMEEditMAKoTOrA",
+            "iflIfEwEreaLOopCoLinmCGUIREfTHaTSUNEMIkU",
+            "dOlPHinDiaMONDRaCewAYbAByZIONov"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan02",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\02 - \u4e5d\u7d1a",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\02 - \u4e5d\u7d1a\\9thKyuu.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\02 - \u4e5d\u7d1a\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "c751767aede993fc2bdd5c2327a951b2",
+        "chartSize": 0.001,
+        "chartTitle": "\u4e5d\u7d1a",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 9th Kyuu",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 1
+        },
+        "chartMakers": {
+            "Dan": "Komi, Taichenko"
+        },
+        "chartAudioFilePath": "preview\\aRIGatoLLrKfeATmiYAMAiMoka.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "aRIGatoLLrKfeATmiYAMAiMoka",
+            "NiTrOSniKIox3lL3N",
+            "touhou16"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan03",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\03 - \u516b\u7d1a",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\03 - \u516b\u7d1a\\8thKyuu.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\03 - \u516b\u7d1a\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "001ff3a129fbf9cb556dd5fe161d47f1",
+        "chartSize": 0.001,
+        "chartTitle": "\u516b\u7d1a",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 8th Kyuu",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 2
+        },
+        "chartMakers": {
+            "Dan": "Dashy, Taichenko, berdstep"
+        },
+        "chartAudioFilePath": "preview\\cocoabreakTOASTIVERNotTrappedPassion2026.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "cocoabreakTOASTIVERNotTrappedPassion2026",
+            "RevivalofAwITHEredTREETaIchENko",
+            "BLACKDIAMONDtd"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan04",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\04 - \u4e03\u7d1a",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\04 - \u4e03\u7d1a\\7thKyuu.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\04 - \u4e03\u7d1a\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "d16d61ab17b594fdcc14500b542e4bbf",
+        "chartSize": 0.001,
+        "chartTitle": "\u4e03\u7d1a",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 7th Kyuu",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 2
+        },
+        "chartMakers": {
+            "Dan": "Colin, sadkay"
+        },
+        "chartAudioFilePath": "preview\\optkracing01.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "optkracing01",
+            "hYpERsUrfaCEGrIgOrIPoinCar",
+            "RIpoFFLUcKYsilenCE"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan05",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\05 - \u516d\u7d1a",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\05 - \u516d\u7d1a\\6thKyuu.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\05 - \u516d\u7d1a\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "5edb72e1a9750b25ab03c09787d18a8d",
+        "chartSize": 0.001,
+        "chartTitle": "\u516d\u7d1a",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 6th Kyuu",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 3
+        },
+        "chartMakers": {
+            "Dan": "DiamondN1nja,Crashnaught, Komi, YSTAR-T"
+        },
+        "chartAudioFilePath": "preview\\exfa01.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "exfa01",
+            "mTGImpaCtAOPentAiKOsoUndteamMaKOtorA",
+            "iNDISTinCTmagiCFRaTeLOz"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan06",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\06 - \u4e94\u7d1a",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\06 - \u4e94\u7d1a\\5thKyuu.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\06 - \u4e94\u7d1a\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "9faa4b413ab0614d86a18deecd4d534e",
+        "chartSize": 0.001,
+        "chartTitle": "\u4e94\u7d1a",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 5th Kyuu",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 4
+        },
+        "chartMakers": {
+            "Dan": "Komi, BeaniCraft, DiamondN1nja"
+        },
+        "chartAudioFilePath": "preview\\feelItaLLGamEEDitracheLtYpeX.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "feelItaLLGamEEDitracheLtYpeX",
+            "youvegotmailphantoskii",
+            "PassAgEdevtheFox"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan07",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\07 - \u56db\u7d1a",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\07 - \u56db\u7d1a\\4thKyuu.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\07 - \u56db\u7d1a\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "0d630089a4e15200de9a8a1df2635f7b",
+        "chartSize": 0.001,
+        "chartTitle": "\u56db\u7d1a",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 4th Kyuu",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 4
+        },
+        "chartMakers": {
+            "Dan": "Colin, Komi, DragonRatTiger"
+        },
+        "chartAudioFilePath": "preview\\weathergirlcolinchart.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "weathergirlcolinchart",
+            "frenzYfEveRmAKOTOrA",
+            "OpTkCh4NostalgicMagic"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan08",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\08 - \u4e09\u7d1a",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\08 - \u4e09\u7d1a\\3rdKyuu.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\08 - \u4e09\u7d1a\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "b2794c98d7fb4000d3026fd20d52bebb",
+        "chartSize": 0.001,
+        "chartTitle": "\u4e09\u7d1a",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 3rd Kyuu",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 5
+        },
+        "chartMakers": {
+            "Dan": "Komi, DiamondN1nja"
+        },
+        "chartAudioFilePath": "preview\\TArAOffIciAlAZ3.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "TArAOffIciAlAZ3",
+            "sNoWcoLoredWOnderLANd31koMi",
+            "DReaMscapemAKOtOrA"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan09",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\09 - \u4e8c\u7d1a",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\09 - \u4e8c\u7d1a\\2ndKyuu.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\09 - \u4e8c\u7d1a\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "5f559802e7f03b2590525882e6325c4a",
+        "chartSize": 0.001,
+        "chartTitle": "\u4e8c\u7d1a",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 2nd Kyuu",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 6
+        },
+        "chartMakers": {
+            "Dan": "Good Night-4U,YSTAR-T, sadkay, Komi"
+        },
+        "chartAudioFilePath": "preview\\NiGhTmARESdEstROyyOutHeFIeLdOFdREamsforgOtTeNWeSHallHelPYOuSleepdreaMseEKErpakUCatOnIEca.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "NiGhTmARESdEstROyyOutHeFIeLdOFdREamsforgOtTeNWeSHallHelPYOuSleepdreaMseEKErpakUCatOnIEca",
+            "hYpERsUrfaCEGrIgOrIPoinCar",
+            "ch6kodoku"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan10",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\10 - \u4e00\u7d1a",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\10 - \u4e00\u7d1a\\1stKyuu.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\10 - \u4e00\u7d1a\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "4cc854756c0793481f6422206cbefa41",
+        "chartSize": 0.001,
+        "chartTitle": "\u4e00\u7d1a",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 1st Kyuu",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 6
+        },
+        "chartMakers": {
+            "Dan": "Makotora, Dashy, IID"
+        },
+        "chartAudioFilePath": "preview\\xrosSImpeRIUmBLAStIXXOR.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "xrosSImpeRIUmBLAStIXXOR",
+            "optkhq09statesofdistortion",
+            "optkch7secret02"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan11",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\11 - \u521d\u6bb5",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\11 - \u521d\u6bb5\\Shodan.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\11 - \u521d\u6bb5\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "99aff06b9a9773a9f871b5fbe13efbde",
+        "chartSize": 0.001,
+        "chartTitle": "\u521d\u6bb5",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 Shodan",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 6
+        },
+        "chartMakers": {
+            "Dan": "bol, Komi, YSTAR-T"
+        },
+        "chartAudioFilePath": "preview\\auCAFDASfaVElasmoUShikOMI.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "auCAFDASfaVElasmoUShikOMI",
+            "4eLiSeMaKOToRA",
+            "ReiteRaTionNUlLENdoFsYSTem"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan12",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\12 - \u4e8c\u6bb5",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\12 - \u4e8c\u6bb5\\2ndDan.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\12 - \u4e8c\u6bb5\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "a2accfb1447ec9e0e0efedd168042de1",
+        "chartSize": 0.001,
+        "chartTitle": "\u4e8c\u6bb5",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 2nd Dan",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 7
+        },
+        "chartMakers": {
+            "Dan": "DiamondN1nja, Dashy, Colin"
+        },
+        "chartAudioFilePath": "preview\\PIKopIkoPArADETonYFeATHAtSuNEMiKu.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "PIKopIkoPArADETonYFeATHAtSuNEMiKu",
+            "sparkleonDiscoholic2026",
+            "changeyourminddogthingmusicfeatlukacolinchartdogthingiscolinandcoliniswhochartedthis"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan13",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\13 - \u4e09\u6bb5",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\13 - \u4e09\u6bb5\\3rdDan.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\13 - \u4e09\u6bb5\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "e4a321e4ad0a47cd0f9801cf4528b010",
+        "chartSize": 0.001,
+        "chartTitle": "\u4e09\u6bb5",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 3rd Dan",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 8.1
+        },
+        "chartMakers": {
+            "Dan": "Komi, Dashy, Colin"
+        },
+        "chartAudioFilePath": "preview\\BERryfeVeRToNyfEaTHatSunEmikU.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "BERryfeVeRToNyfEaTHatSunEmikU",
+            "CONTINuINgHEarTTOnefEAThaTsUnemIku",
+            "catandthebleepmachinecolinchartmeeeeoooowww"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan14",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\14 - \u56db\u6bb5",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\14 - \u56db\u6bb5\\4thDan.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\14 - \u56db\u6bb5\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "f09db4a044cb47aeecab53d8ee1d2d1f",
+        "chartSize": 0.001,
+        "chartTitle": "\u56db\u6bb5",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 4th Dan",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 8.5
+        },
+        "chartMakers": {
+            "Dan": "BeaniCraft, YSTAR-T,sadkay, Dashy"
+        },
+        "chartAudioFilePath": "preview\\tofeelalivephantoskii.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "tofeelalivephantoskii",
+            "midSUmMErMiDNighTGAmecuTbITLIE",
+            "biRkieorAToRUk"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan15",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\15 - \u4e94\u6bb5",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\15 - \u4e94\u6bb5\\5thDan.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\15 - \u4e94\u6bb5\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "c1042e10f3538eec7c35fc7aa9f17c81",
+        "chartSize": 0.001,
+        "chartTitle": "\u4e94\u6bb5",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 5th Dan",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 8.6
+        },
+        "chartMakers": {
+            "Dan": "Komi, YSTAR-T, bol"
+        },
+        "chartAudioFilePath": "preview\\IrIDeSCENTbeautygameEdITsuKimaaLtERA.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "IrIDeSCENTbeautygameEdITsuKimaaLtERA",
+            "DAyGlasSlitEFErretdOT",
+            "APeiRoscOpYDAShy"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan16",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\16 - \u516d\u6bb5",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\16 - \u516d\u6bb5\\6thDan.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\16 - \u516d\u6bb5\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "59e2ada56c34f8ab120d8fcb1c90cad9",
+        "chartSize": 0.001,
+        "chartTitle": "\u516d\u6bb5",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 6th Dan",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 8.8
+        },
+        "chartMakers": {
+            "Dan": "DiamondN1nja, sadkay"
+        },
+        "chartAudioFilePath": "preview\\fleSHPUnkOPENtAiKoEditDAwMII.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "fleSHPUnkOPENtAiKoEditDAwMII",
+            "aCAdeNCEOfTheLOTUsESfrAnKLeANklEs",
+            "quEenOFDESTRUcTIONZqR"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan17",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\17 - \u4e03\u6bb5",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\17 - \u4e03\u6bb5\\7thDan.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\17 - \u4e03\u6bb5\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "bbcf99633f620189cbca48de402bf5fe",
+        "chartSize": 0.001,
+        "chartTitle": "\u4e03\u6bb5",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 7th Dan",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 9.3
+        },
+        "chartMakers": {
+            "Dan": "Taichenko, YSTAR-T, DiamondN1nja"
+        },
+        "chartAudioFilePath": "preview\\GaLaxYFaLLtAichEnkO.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "GaLaxYFaLLtAichEnkO",
+            "MoUNtainkInGmAkOtora",
+            "LOvEtOnIGHThexAcUBe"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan18",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\18 - \u516b\u6bb5",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\18 - \u516b\u6bb5\\8thDan.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\18 - \u516b\u6bb5\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "76e27ebc348019c5bcfbff85f8d950b3",
+        "chartSize": 0.001,
+        "chartTitle": "\u516b\u6bb5",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 8th Dan",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 9.5
+        },
+        "chartMakers": {
+            "Dan": "Ryuto Setsujin, DiamondN1nja, Makotora"
+        },
+        "chartAudioFilePath": "preview\\RastGAMES3KadoYuruka.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "RastGAMES3KadoYuruka",
+            "CAtsrulECHIlLDIvE",
+            "narOudaK"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan19",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\19 - \u4e5d\u6bb5",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\19 - \u4e5d\u6bb5\\9thDan.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\19 - \u4e5d\u6bb5\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "af6e711d70b306660524907922f3598b",
+        "chartSize": 0.001,
+        "chartTitle": "\u4e5d\u6bb5",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 9th Dan",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 9.9
+        },
+        "chartMakers": {
+            "Dan": "DynGMD,TFD500, Makotora, DiamondN1nja"
+        },
+        "chartAudioFilePath": "preview\\aGaInsTthEWORlDdyNGmDVsTfD500.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "aGaInsTthEWORlDdyNGmDVsTfD500",
+            "LIesoFmmouSHikoMi",
+            "fOrTaLiCEzxnx"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
         "uniqueId": "cIJCyXU883gyZU5D2sE317xYcPMUYnwhlVQzM1MSrci6znM65C9TLmKuAkWZhQfr",
         "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko Example Dans\\99. \u4f8b\u6bb5",
         "tjaFilesPath": [
@@ -18015,7 +18641,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\01 - Sweet\\TSW02 - Next To You",
         "tjaFilesPath": [
             "S2 Taiko Towers\\01 - Sweet\\TSW02 - Next To You\\Next To You.optktct",
-            "S2 Taiko Towers\\01 - Sweet\\TSW02 - Next To You\\uniqueID.json"
+            "S2 Taiko Towers\\01 - Sweet\\TSW02 - Next To You\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW02 - Next To You\\Unlock.json"
         ],
         "tjaGenreFolder": "01 - Sweet",
         "tjaMD5": "34f958374dec48383e01fa5717904f95",
@@ -18042,7 +18669,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\01 - Sweet\\TSW03 - Rainy Night II",
         "tjaFilesPath": [
             "S2 Taiko Towers\\01 - Sweet\\TSW03 - Rainy Night II\\Rainy Night II.optktct",
-            "S2 Taiko Towers\\01 - Sweet\\TSW03 - Rainy Night II\\uniqueID.json"
+            "S2 Taiko Towers\\01 - Sweet\\TSW03 - Rainy Night II\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW03 - Rainy Night II\\Unlock.json"
         ],
         "tjaGenreFolder": "01 - Sweet",
         "tjaMD5": "9c76e291fc965ce1ae1d95576c981683",
@@ -18069,6 +18697,7 @@
         "tjaFolderPath": "S2 Taiko Towers\\01 - Sweet\\TSW04 - Zerst\u00f6ren",
         "tjaFilesPath": [
             "S2 Taiko Towers\\01 - Sweet\\TSW04 - Zerst\u00f6ren\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW04 - Zerst\u00f6ren\\Unlock.json",
             "S2 Taiko Towers\\01 - Sweet\\TSW04 - Zerst\u00f6ren\\Zerst\u00f6ren.optktct"
         ],
         "tjaGenreFolder": "01 - Sweet",
@@ -18096,7 +18725,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\01 - Sweet\\TSW06 - Deceiver Terminus",
         "tjaFilesPath": [
             "S2 Taiko Towers\\01 - Sweet\\TSW06 - Deceiver Terminus\\DeceiverTerminus.optktct",
-            "S2 Taiko Towers\\01 - Sweet\\TSW06 - Deceiver Terminus\\uniqueID.json"
+            "S2 Taiko Towers\\01 - Sweet\\TSW06 - Deceiver Terminus\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW06 - Deceiver Terminus\\Unlock.json"
         ],
         "tjaGenreFolder": "01 - Sweet",
         "tjaMD5": "38fe46e375a4769a735bb9befd6d83e9",
@@ -18123,7 +18753,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\01 - Sweet\\TSW07 - Synthsea",
         "tjaFilesPath": [
             "S2 Taiko Towers\\01 - Sweet\\TSW07 - Synthsea\\Synthsea.optktct",
-            "S2 Taiko Towers\\01 - Sweet\\TSW07 - Synthsea\\uniqueID.json"
+            "S2 Taiko Towers\\01 - Sweet\\TSW07 - Synthsea\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW07 - Synthsea\\Unlock.json"
         ],
         "tjaGenreFolder": "01 - Sweet",
         "tjaMD5": "22ff355aca9d69cf7d6fa358611c5923",
@@ -18150,6 +18781,7 @@
         "tjaFolderPath": "S2 Taiko Towers\\01 - Sweet\\TSW09 - Welcome To The Cafe",
         "tjaFilesPath": [
             "S2 Taiko Towers\\01 - Sweet\\TSW09 - Welcome To The Cafe\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW09 - Welcome To The Cafe\\Unlock.json",
             "S2 Taiko Towers\\01 - Sweet\\TSW09 - Welcome To The Cafe\\WelcomeToTheCafe.optktct"
         ],
         "tjaGenreFolder": "01 - Sweet",
@@ -18177,7 +18809,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\01 - Sweet\\TSW10 - Rainy Night III ~Samsara~",
         "tjaFilesPath": [
             "S2 Taiko Towers\\01 - Sweet\\TSW10 - Rainy Night III ~Samsara~\\Rainy Night III ~\u8f2a\u56de~.optktct",
-            "S2 Taiko Towers\\01 - Sweet\\TSW10 - Rainy Night III ~Samsara~\\uniqueID.json"
+            "S2 Taiko Towers\\01 - Sweet\\TSW10 - Rainy Night III ~Samsara~\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW10 - Rainy Night III ~Samsara~\\Unlock.json"
         ],
         "tjaGenreFolder": "01 - Sweet",
         "tjaMD5": "7d44fa5b2bc94338a67dd60df1e4132f",
@@ -18207,7 +18840,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\01 - Sweet\\TSW12 - Grand Fantasy after Motifs",
         "tjaFilesPath": [
             "S2 Taiko Towers\\01 - Sweet\\TSW12 - Grand Fantasy after Motifs\\gfantasy.optktct",
-            "S2 Taiko Towers\\01 - Sweet\\TSW12 - Grand Fantasy after Motifs\\uniqueID.json"
+            "S2 Taiko Towers\\01 - Sweet\\TSW12 - Grand Fantasy after Motifs\\uniqueID.json",
+            "S2 Taiko Towers\\01 - Sweet\\TSW12 - Grand Fantasy after Motifs\\Unlock.json"
         ],
         "tjaGenreFolder": "01 - Sweet",
         "tjaMD5": "1e5a0c1b1c255c4e45800c52ab967f42",
@@ -18234,6 +18868,7 @@
         "tjaFolderPath": "S2 Taiko Towers\\02 - Spicy\\TSP02 - Welcome To The Cafe",
         "tjaFilesPath": [
             "S2 Taiko Towers\\02 - Spicy\\TSP02 - Welcome To The Cafe\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP02 - Welcome To The Cafe\\Unlock.json",
             "S2 Taiko Towers\\02 - Spicy\\TSP02 - Welcome To The Cafe\\WelcomeToTheCafe.optktct"
         ],
         "tjaGenreFolder": "02 - Spicy",
@@ -18261,7 +18896,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\02 - Spicy\\TSP03 - Next To You",
         "tjaFilesPath": [
             "S2 Taiko Towers\\02 - Spicy\\TSP03 - Next To You\\Next To You.optktct",
-            "S2 Taiko Towers\\02 - Spicy\\TSP03 - Next To You\\uniqueID.json"
+            "S2 Taiko Towers\\02 - Spicy\\TSP03 - Next To You\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP03 - Next To You\\Unlock.json"
         ],
         "tjaGenreFolder": "02 - Spicy",
         "tjaMD5": "2252ea2f37b72dae6ef0356e7282d195",
@@ -18288,7 +18924,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\02 - Spicy\\TSP04 - Rainy Night ~Dispelled~",
         "tjaFilesPath": [
             "S2 Taiko Towers\\02 - Spicy\\TSP04 - Rainy Night ~Dispelled~\\Rainy Night ~\u96f2\u98db\u9727\u6563~.optktct",
-            "S2 Taiko Towers\\02 - Spicy\\TSP04 - Rainy Night ~Dispelled~\\uniqueID.json"
+            "S2 Taiko Towers\\02 - Spicy\\TSP04 - Rainy Night ~Dispelled~\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP04 - Rainy Night ~Dispelled~\\Unlock.json"
         ],
         "tjaGenreFolder": "02 - Spicy",
         "tjaMD5": "a9d36df2e12f1c848d149b0d18c2dd4b",
@@ -18319,7 +18956,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\02 - Spicy\\TSP05 - Gewissenbisse",
         "tjaFilesPath": [
             "S2 Taiko Towers\\02 - Spicy\\TSP05 - Gewissenbisse\\Gewissenbisse.optktct",
-            "S2 Taiko Towers\\02 - Spicy\\TSP05 - Gewissenbisse\\uniqueID.json"
+            "S2 Taiko Towers\\02 - Spicy\\TSP05 - Gewissenbisse\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP05 - Gewissenbisse\\Unlock.json"
         ],
         "tjaGenreFolder": "02 - Spicy",
         "tjaMD5": "f25db5e5f25f3c54594ad456e42c6012",
@@ -18346,7 +18984,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\02 - Spicy\\TSP06 - Deceiver Terminus",
         "tjaFilesPath": [
             "S2 Taiko Towers\\02 - Spicy\\TSP06 - Deceiver Terminus\\DeceiverTerminus.optktct",
-            "S2 Taiko Towers\\02 - Spicy\\TSP06 - Deceiver Terminus\\uniqueID.json"
+            "S2 Taiko Towers\\02 - Spicy\\TSP06 - Deceiver Terminus\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP06 - Deceiver Terminus\\Unlock.json"
         ],
         "tjaGenreFolder": "02 - Spicy",
         "tjaMD5": "39a86da88d169120df1f7f20eac5236a",
@@ -18373,7 +19012,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\02 - Spicy\\TSP07 - Synthsea",
         "tjaFilesPath": [
             "S2 Taiko Towers\\02 - Spicy\\TSP07 - Synthsea\\Synthsea.optktct",
-            "S2 Taiko Towers\\02 - Spicy\\TSP07 - Synthsea\\uniqueID.json"
+            "S2 Taiko Towers\\02 - Spicy\\TSP07 - Synthsea\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP07 - Synthsea\\Unlock.json"
         ],
         "tjaGenreFolder": "02 - Spicy",
         "tjaMD5": "9f209dd893e49cc92e7330cdd20cf1a3",
@@ -18400,7 +19040,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\02 - Spicy\\TSP10 - Rainy Night III ~Samsara~",
         "tjaFilesPath": [
             "S2 Taiko Towers\\02 - Spicy\\TSP10 - Rainy Night III ~Samsara~\\Rainy Night III ~\u8f2a\u56de~.optktct",
-            "S2 Taiko Towers\\02 - Spicy\\TSP10 - Rainy Night III ~Samsara~\\uniqueID.json"
+            "S2 Taiko Towers\\02 - Spicy\\TSP10 - Rainy Night III ~Samsara~\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP10 - Rainy Night III ~Samsara~\\Unlock.json"
         ],
         "tjaGenreFolder": "02 - Spicy",
         "tjaMD5": "723aa468b1d5c08bdf21a97a13078a5e",
@@ -18430,7 +19071,8 @@
         "tjaFolderPath": "S2 Taiko Towers\\02 - Spicy\\TSP12 - Grand Fantasy after Motifs",
         "tjaFilesPath": [
             "S2 Taiko Towers\\02 - Spicy\\TSP12 - Grand Fantasy after Motifs\\gfantasy.optktct",
-            "S2 Taiko Towers\\02 - Spicy\\TSP12 - Grand Fantasy after Motifs\\uniqueID.json"
+            "S2 Taiko Towers\\02 - Spicy\\TSP12 - Grand Fantasy after Motifs\\uniqueID.json",
+            "S2 Taiko Towers\\02 - Spicy\\TSP12 - Grand Fantasy after Motifs\\Unlock.json"
         ],
         "tjaGenreFolder": "02 - Spicy",
         "tjaMD5": "73e70eb04646c796ec60ca55a510e0f6",

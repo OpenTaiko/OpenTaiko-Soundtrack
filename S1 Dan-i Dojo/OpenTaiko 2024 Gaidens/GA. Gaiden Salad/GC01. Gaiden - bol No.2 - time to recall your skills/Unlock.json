@@ -1,0 +1,16 @@
+{
+	"hidden_index": 2,
+	"rarity": "Rare",
+	"condition": "sg",
+	"type": "me",
+	"values": [
+		20, 3,
+		20, 3,
+		20, 3
+	],
+	"references": [
+		"OpenTaiko Chapter I",
+		"OpenTaiko Chapter II",
+		"OpenTaiko Chapter III"
+	]
+}

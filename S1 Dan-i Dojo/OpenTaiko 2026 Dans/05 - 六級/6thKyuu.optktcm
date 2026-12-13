@@ -1,0 +1,33 @@
+{
+	"title": "六級",
+	"subtitle": "OpenTaiko 2026 6th Kyuu",
+	"level": 3,
+	"dan_tick": 0,
+	"dan_tick_color": [231, 207, 180],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [78, 89]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [80, 85]
+		}
+	],
+	"charts": [
+		{
+			"id": "exfa01",
+			"difficulty": "normal"
+		},
+		{
+			"id": "mTGImpaCtAOPentAiKOsoUndteamMaKOtorA",
+			"difficulty": "normal"
+		},
+		{
+			"id": "iNDISTinCTmagiCFRaTeLOz",
+			"difficulty": "normal"
+		}
+	]
+}

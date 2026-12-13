@@ -1,0 +1,43 @@
+{
+	"title": "八段",
+	"subtitle": "OpenTaiko 2026 8th Dan",
+	"level": 9.5,
+	"dan_tick": 2,
+	"dan_tick_color": [168, 195, 188],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [99, 100]
+		},
+		{
+			"type": "jg",
+			"range": "less",
+			"value": [226, 168]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [12, 6]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [324, 353]
+		}
+	],
+	"charts": [
+		{
+			"id": "RastGAMES3KadoYuruka",
+			"difficulty": "oni"
+		},
+		{
+			"id": "CAtsrulECHIlLDIvE",
+			"difficulty": "edit"
+		},
+		{
+			"id": "narOudaK",
+			"difficulty": "oni"
+		}
+	]
+}

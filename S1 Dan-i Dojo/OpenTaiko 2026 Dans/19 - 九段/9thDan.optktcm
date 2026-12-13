@@ -1,0 +1,43 @@
+{
+	"title": "九段",
+	"subtitle": "OpenTaiko 2026 9th Dan",
+	"level": 9.9,
+	"dan_tick": 2,
+	"dan_tick_color": [153, 102, 204],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [100, 100]
+		},
+		{
+			"type": "jg",
+			"range": "less",
+			"value": [170, 115]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [10, 5]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [216, 243]
+		}
+	],
+	"charts": [
+		{
+			"id": "aGaInsTthEWORlDdyNGmDVsTfD500",
+			"difficulty": "oni"
+		},
+		{
+			"id": "LIesoFmmouSHikoMi",
+			"difficulty": "oni"
+		},
+		{
+			"id": "fOrTaLiCEzxnx",
+			"difficulty": "oni"
+		}
+	]
+}

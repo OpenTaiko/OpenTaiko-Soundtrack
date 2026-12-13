@@ -1,0 +1,38 @@
+{
+	"title": "一級",
+	"subtitle": "OpenTaiko 2026 1st Kyuu",
+	"level": 6,
+	"dan_tick": 0,
+	"dan_tick_color": [218, 109, 66],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [88, 94]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [80, 85]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [40, 30]
+		}
+	],
+	"charts": [
+		{
+			"id": "xrosSImpeRIUmBLAStIXXOR",
+			"difficulty": "hard"
+		},
+		{
+			"id": "optkhq09statesofdistortion",
+			"difficulty": "hard"
+		},
+		{
+			"id": "optkch7secret02",
+			"difficulty": "hard"
+		}
+	]
+}

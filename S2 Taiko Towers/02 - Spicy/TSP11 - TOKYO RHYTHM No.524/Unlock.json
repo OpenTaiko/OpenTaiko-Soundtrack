@@ -1,0 +1,11 @@
+{
+	"hidden_index": 1,
+	"rarity": "Uncommon",
+	"condition": "orcomb",
+	"type": "me",
+	"values": [],
+	"references": [
+		"{\"condition\":\"sp\",\"type\":\"me\",\"values\":[3,2],\"references\":[\"toKyOrhyTHmNO524fALl\"]}",
+		"{\"condition\":\"sp\",\"type\":\"me\",\"values\":[4,2],\"references\":[\"toKyOrhyTHmNO524fALl\"]}"
+	]
+}

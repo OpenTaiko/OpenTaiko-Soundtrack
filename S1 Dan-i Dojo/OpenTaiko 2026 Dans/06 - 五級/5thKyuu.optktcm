@@ -1,0 +1,38 @@
+{
+	"title": "五級",
+	"subtitle": "OpenTaiko 2026 5th Kyuu",
+	"level": 4,
+	"dan_tick": 0,
+	"dan_tick_color": [218, 109, 66],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [80, 90]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [72, 81]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [80, 50]
+		}
+	],
+	"charts": [
+		{
+			"id": "feelItaLLGamEEDitracheLtYpeX",
+			"difficulty": "normal"
+		},
+		{
+			"id": "youvegotmailphantoskii",
+			"difficulty": "normal"
+		},
+		{
+			"id": "PassAgEdevtheFox",
+			"difficulty": "normal"
+		}
+	]
+}

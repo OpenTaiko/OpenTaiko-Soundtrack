@@ -1,0 +1,43 @@
+{
+	"title": "五段",
+	"subtitle": "OpenTaiko 2026 5th Dan",
+	"level": 8.6,
+	"dan_tick": 1,
+	"dan_tick_color": [184, 115, 51],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [98, 99]
+		},
+		{
+			"type": "a",
+			"range": "more",
+			"value": [90, 92]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [22, 13]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [370, 399]
+		}
+	],
+	"charts": [
+		{
+			"id": "IrIDeSCENTbeautygameEdITsuKimaaLtERA",
+			"difficulty": "oni"
+		},
+		{
+			"id": "DAyGlasSlitEFErretdOT",
+			"difficulty": "oni"
+		},
+		{
+			"id": "APeiRoscOpYDAShy",
+			"difficulty": "oni"
+		}
+	]
+}

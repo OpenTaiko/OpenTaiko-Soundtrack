@@ -9576,7 +9576,7 @@
             "08 OpenTaiko Chapter VIII\\334 - Au Cafe das Favelas\\uniqueID.json"
         ],
         "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
-        "tjaMD5": "57524df068ebc90831f42f0a882152ab",
+        "tjaMD5": "f98afc1a059f275a0a938b18202baad4",
         "chartSize": 2.196,
         "chartTitle": "Au Caf\u00e9 das Favelas",
         "chartTitles": {},
@@ -9585,7 +9585,7 @@
             "JA": "\u7533\u3057\u30b3\u30df"
         },
         "chartDifficulties": {
-            "Edit": 9.1,
+            "Edit": 9.8,
             "Oni": 6,
             "Hard": 5,
             "Normal": 4,
@@ -9608,11 +9608,12 @@
         "tjaFilesPath": [
             "08 OpenTaiko Chapter VIII\\335 - Midsummer Midnight\\Midsummer Midnight.ogg",
             "08 OpenTaiko Chapter VIII\\335 - Midsummer Midnight\\Midsummer Midnight.tja",
+            "08 OpenTaiko Chapter VIII\\335 - Midsummer Midnight\\MM.jpg",
             "08 OpenTaiko Chapter VIII\\335 - Midsummer Midnight\\uniqueID.json"
         ],
         "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
-        "tjaMD5": "598caf0a06671830bfe23c7a93a6feeb",
-        "chartSize": 2.656,
+        "tjaMD5": "26b0fb715378c19463092791afd69648",
+        "chartSize": 3.185,
         "chartTitle": "Midsummer Midnight (Game Cut.)",
         "chartTitles": {},
         "chartSubtitle": "Bit Lie",
@@ -9632,7 +9633,7 @@
             "Easy": "YSTAR-T"
         },
         "chartAudioFilePath": "preview\\midSUmMErMiDNighTGAmecuTbITLIE.ogg",
-        "chartJacketFilePath": null,
+        "chartJacketFilePath": "08 OpenTaiko Chapter VIII\\335 - Midsummer Midnight\\MM.jpg",
         "chartHoFRanks": {}
     },
     {
@@ -10655,11 +10656,12 @@
         "tjaFilesPath": [
             "08 OpenTaiko Chapter VIII\\368 - Yoake no Voyage Comet\\uniqueID.json",
             "08 OpenTaiko Chapter VIII\\368 - Yoake no Voyage Comet\\Yoake no Voyage Comet.ogg",
+            "08 OpenTaiko Chapter VIII\\368 - Yoake no Voyage Comet\\Yoake no Voyage Comet.png",
             "08 OpenTaiko Chapter VIII\\368 - Yoake no Voyage Comet\\Yoake no Voyage Comet.tja"
         ],
         "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
-        "tjaMD5": "7622e652966047b193f23db2e47e09c2",
-        "chartSize": 4.775,
+        "tjaMD5": "062d145051c741cdbf46a152a6f5c262",
+        "chartSize": 5.624,
         "chartTitle": "Yoake no Voyage Comet",
         "chartTitles": {
             "JA": "\u591c\u660e\u3051\u306e\u30f4\u30a9\u30e4\u30fc\u30b8\u30e5\u30b3\u30e1\u30c3\u30c8"
@@ -10681,7 +10683,7 @@
             "Easy": "Komi"
         },
         "chartAudioFilePath": "preview\\yoAkENoVOyageCoMeT10tEl.ogg",
-        "chartJacketFilePath": null,
+        "chartJacketFilePath": "08 OpenTaiko Chapter VIII\\368 - Yoake no Voyage Comet\\Yoake no Voyage Comet.png",
         "chartHoFRanks": {}
     },
     {
@@ -10915,6 +10917,42 @@
         "chartHoFRanks": {}
     },
     {
+        "uniqueId": "fUukaRINcubEy",
+        "tjaFolderPath": "08 OpenTaiko Chapter VIII\\376 - Fuukarin",
+        "tjaFilesPath": [
+            "08 OpenTaiko Chapter VIII\\376 - Fuukarin\\Fuukarin.jpg",
+            "08 OpenTaiko Chapter VIII\\376 - Fuukarin\\Fuukarin.ogg",
+            "08 OpenTaiko Chapter VIII\\376 - Fuukarin\\Fuukarin.tja",
+            "08 OpenTaiko Chapter VIII\\376 - Fuukarin\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
+        "tjaMD5": "4885e3c740eecdacd3ea33d547bc3775",
+        "chartSize": 4.202,
+        "chartTitle": "Fuukarin",
+        "chartTitles": {
+            "JP": "\u98a8\u706b\u8f2a"
+        },
+        "chartSubtitle": "Cubey",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Edit": 11.1,
+            "Oni": 10.3,
+            "Hard": 8.0,
+            "Normal": 7.0,
+            "Easy": 5.0
+        },
+        "chartMakers": {
+            "Edit": "YSTAR-T",
+            "Oni": "YSTAR-T",
+            "Hard": "YSTAR-T",
+            "Normal": "YSTAR-T",
+            "Easy": "YSTAR-T"
+        },
+        "chartAudioFilePath": "preview\\fUukaRINcubEy.ogg",
+        "chartJacketFilePath": "08 OpenTaiko Chapter VIII\\376 - Fuukarin\\Fuukarin.jpg",
+        "chartHoFRanks": {}
+    },
+    {
         "uniqueId": "100CaRatsmoKEpoiNTbiLLiUmmOto",
         "tjaFolderPath": "08 OpenTaiko Chapter VIII\\377 - 100 Carat Smoke Point",
         "tjaFilesPath": [
@@ -10978,6 +11016,39 @@
             "Easy": "bol"
         },
         "chartAudioFilePath": "preview\\iNFIlTraTIONGaMeVersMA11OWlXEnSTRal.ogg",
+        "chartJacketFilePath": null,
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "InTEgRaTEdGOChAwtgm",
+        "tjaFolderPath": "08 OpenTaiko Chapter VIII\\379 - IntegratedGotcha",
+        "tjaFilesPath": [
+            "08 OpenTaiko Chapter VIII\\379 - IntegratedGotcha\\IntegratedGocha.ogg",
+            "08 OpenTaiko Chapter VIII\\379 - IntegratedGotcha\\IntegratedGocha.tja",
+            "08 OpenTaiko Chapter VIII\\379 - IntegratedGotcha\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
+        "tjaMD5": "f43d1cd64452450be0dc255d28c772e8",
+        "chartSize": 3.209,
+        "chartTitle": "IntegratedGocha",
+        "chartTitles": {},
+        "chartSubtitle": "WTGM",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Oni": 10.4,
+            "Edit": 11.4,
+            "Hard": 8.5,
+            "Normal": 7.0,
+            "Easy": 5.0
+        },
+        "chartMakers": {
+            "Oni": "sadkay",
+            "Edit": "Komi",
+            "Hard": "sadkay",
+            "Normal": "sadkay",
+            "Easy": "sadkay"
+        },
+        "chartAudioFilePath": "preview\\InTEgRaTEdGOChAwtgm.ogg",
         "chartJacketFilePath": null,
         "chartHoFRanks": {}
     },
@@ -15260,7 +15331,7 @@
             "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\20 - \u5341\u6bb5\\uniqueID.json"
         ],
         "tjaGenreFolder": "OpenTaiko 2026 Dans",
-        "tjaMD5": "71d727d03b74b8257215497ec223eeb8",
+        "tjaMD5": "0c8005dafed3f068134d5efa3708d297",
         "chartSize": 15.936,
         "chartTitle": "\u5341\u6bb5",
         "chartTitles": {},

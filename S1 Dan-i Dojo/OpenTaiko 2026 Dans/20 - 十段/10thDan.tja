@@ -14,7 +14,7 @@ EXAM4:r,201,211,m
 DANTICK:2
 DANTICKCOLOR:#9966cc
 #START
-#NEXTSONG 夜明けのヴォヤージュコメット,10tel,OpenTaiko Chapter VIII,1.ogg,350,80,10.2,3
+#NEXTSONG 夜明けのヴォヤージュコメット,てんてる,OpenTaiko Chapter VIII,1.ogg,350,80,10.2,3
 #BPMCHANGE 220
 #MEASURE 4/4
 #SCROLL 1.0

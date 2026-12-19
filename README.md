@@ -350,7 +350,7 @@ All OpenTaiko songs, to be used with the OpenTaiko Hub
 346 - Lies of M : MoushiKomi (Chart by Makotora)
 347 - INDISTINCTMAGIC : Frateloz - https://youtube.com/@frateloz0 (Chart by YSTAR-T)
 348 - 残響 -Reverberation- -optk edit- : Autezz vs Novielle - https://autezz.carrd.co/ https://youtube.com/@autezz https://youtube.com/@novielle_dtm (Chart by bol)
-
+349 - preserve : OpenTaiko Sound Team "Dashy" - https://www.youtube.com/c/DashyDesu (Chart by YSTAR-T)
 350 - 雪色ワンダーランド : 31Komi (Chart by DiamondN1nja and Dashy)
 
 352 - Blessing from a Goddess : FrankleAnkles ft. Dashy, - https://www.youtube.com/c/DashyDesu https://www.youtube.com/@FrankleAnkles (Chart by YSTAR-T)
@@ -377,9 +377,10 @@ All OpenTaiko songs, to be used with the OpenTaiko Hub
 373 - Fleshpunk (OpenTaiko Edit) : DawMii - https://www.youtube.com/@DawMiiMusic (Chart by Komi and DiamondN1nja)
 374 - Pathetic Mouse : Tatsuoto - https://soundcloud.com/panasonic-cat (Chart by YSTAR-T)
 375 - Subwoofer Carnival : Limefruit.ラィフル〜 - https://www.instagram.com/limefruit_1003s?stkn=dW04NXRzdWx0ejA1 https://youtube.com/@limefruit1234?si=4o62Y6sa7KW91fEP (Chart by bol)
-
+376 - 風火輪 : Cubey - https://soundcloud.com/cubeythepenguin (Chart by YSTAR-T)
 377 - 100 Carat Smoke Point : BilliumMoto - https://soundcloud.com/billiummoto (Chart by Komi and AsPho)
 378 - INFILTRATION!! (Game Ver.) : SMA11OWL & XensTral - https://www.youtube.com/@SMA11OWLMUSIC (Chart by bol)
+379 - IntegratedGotcha : WTGM - https://youtube.com/@kumorarika_official?si=05gA43DIy4f6TQfi (Chart by sadkay and Komi)
 
 381 - NEP0：10RUPTIVEブロカント : OPTK-HQ=CHANNEL5187 respects to BeaniCraft (Chart by OPTK-HQ)
 382 - NEP0：TERMINALD14Lアルテミス : OPTK-HQ=CHANNEL0117 (Chart by OPTK-HQ)
@@ -449,6 +450,7 @@ Some of the visuals (preimages and videos) are made by the composers themselves,
 336 - BERRY FEVER : toofless
 337 - ELEDREAM : poss4m
 356 - re:iteration = NULL (Calm Version of "they remember her memory" World) : MONOHALLS
+368 - 夜明けのヴォヤージュコメット : 2371P
 T07 - Abyss : LeoO
 T10 - Disintegrated Laevatein : LeoO
 P06 - Zealous Seeker : Michikoiku

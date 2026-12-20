@@ -10128,6 +10128,37 @@
         "chartHoFRanks": {}
     },
     {
+        "uniqueId": "MAGICALsPacEtRAvEltaKaHIRoaokI",
+        "tjaFolderPath": "08 OpenTaiko Chapter VIII\\351 - Magical Space Travel",
+        "tjaFilesPath": [
+            "08 OpenTaiko Chapter VIII\\351 - Magical Space Travel\\Magical Space Travel.ogg",
+            "08 OpenTaiko Chapter VIII\\351 - Magical Space Travel\\Magical Space Travel.tja",
+            "08 OpenTaiko Chapter VIII\\351 - Magical Space Travel\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
+        "tjaMD5": "b22880cc9d1d752a607cb0677773ffd5",
+        "chartSize": 6.456,
+        "chartTitle": "Magical Space Travel",
+        "chartTitles": {},
+        "chartSubtitle": "Takahiro Aoki",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Oni": 9.8,
+            "Hard": 7,
+            "Normal": 7.0,
+            "Easy": 5.0
+        },
+        "chartMakers": {
+            "Oni": "DiamondN1nja",
+            "Hard": "DiamondN1nja",
+            "Normal": "DiamondN1nja",
+            "Easy": "DiamondN1nja"
+        },
+        "chartAudioFilePath": "preview\\MAGICALsPacEtRAvEltaKaHIRoaokI.ogg",
+        "chartJacketFilePath": null,
+        "chartHoFRanks": {}
+    },
+    {
         "uniqueId": "BLeSsiNgFromaGODdESSfrAnKlEAnKlEsfTdaShy",
         "tjaFolderPath": "08 OpenTaiko Chapter VIII\\352 - Blessing from a Godess",
         "tjaFilesPath": [

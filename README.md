@@ -352,7 +352,7 @@ All OpenTaiko songs, to be used with the OpenTaiko Hub
 348 - 残響 -Reverberation- -optk edit- : Autezz vs Novielle - https://autezz.carrd.co/ https://youtube.com/@autezz https://youtube.com/@novielle_dtm (Chart by bol)
 349 - preserve : OpenTaiko Sound Team "Dashy" - https://www.youtube.com/c/DashyDesu (Chart by YSTAR-T)
 350 - 雪色ワンダーランド : 31Komi (Chart by DiamondN1nja and Dashy)
-
+351 - Magical Space Travel : Takahiro Aoki - https://soundcloud.com/takahiro-aoki/magical-space-travel (Chart by the real DiamondN1nja)
 352 - Blessing from a Goddess : FrankleAnkles ft. Dashy, - https://www.youtube.com/c/DashyDesu https://www.youtube.com/@FrankleAnkles (Chart by YSTAR-T)
 353 - blowfish snorkeling : phonon & Israel Strom - https://www.youtube.com/@ijandphonon/videos (Chart by DiamondN1nja)
 354 - Pat Metheny Remix : phonon & Israel Strom - https://www.youtube.com/@ijandphonon/videos (Chart by YSTAR-T)

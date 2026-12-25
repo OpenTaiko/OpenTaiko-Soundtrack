@@ -1,0 +1,46 @@
+{
+	"title": "<c.#e3faff>達人</c>",
+	"subtitle": "OpenTaiko 2026 Tatsujin",
+	"level": 12.0,
+	"dan_tick": 4,
+	"dan_tick_color": [185, 242, 255],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [100, 100]
+		},
+		{
+			"type": "jg",
+			"range": "less",
+			"value": [12, 5]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [4, 2]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [345, 370]
+		}
+	],
+	"charts": [
+		{
+			"id": "100CaRatsmoKEpoiNTbiLLiUmmOto",
+			"difficulty": "edit",
+			"title_show": true
+		},
+		{
+			"id": "InTEgRaTEdGOChAwtgm",
+			"difficulty": "edit",
+			"title_show": true
+		},
+		{
+			"id": "yellowrizz",
+			"difficulty": "edit",
+			"title_show": true
+		}
+	]
+}

@@ -381,7 +381,7 @@ All OpenTaiko songs, to be used with the OpenTaiko Hub
 377 - 100 Carat Smoke Point : BilliumMoto - https://soundcloud.com/billiummoto (Chart by Komi and AsPho)
 378 - INFILTRATION!! (Game Ver.) : SMA11OWL & XensTral - https://www.youtube.com/@SMA11OWLMUSIC (Chart by bol)
 379 - IntegratedGotcha : WTGM - https://youtube.com/@kumorarika_official?si=05gA43DIy4f6TQfi (Chart by sadkay and Komi)
-
+380 - A Memoir of an Odyssey in the Forlorn Past : Dashy, v.s. Steven Wan https://www.youtube.com/c/DashyDesu https://www.youtube.com/@stevenwanyhcomposer (Chart by bol, Dashy and Komi)
 381 - NEP0：10RUPTIVEブロカント : OPTK-HQ=CHANNEL5187 respects to BeaniCraft (Chart by OPTK-HQ)
 382 - NEP0：TERMINALD14Lアルテミス : OPTK-HQ=CHANNEL0117 (Chart by OPTK-HQ)
 ```

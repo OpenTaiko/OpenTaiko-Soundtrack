@@ -1,0 +1,45 @@
+{
+	"title": "<c.#ffef99>仙人</c>",
+	"subtitle": "OpenTaiko 2026 Senjin",
+	"level": 11.5,
+	"dan_tick": 3,
+	"dan_tick_color": [255, 215, 0],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [100, 100]
+		},
+		{
+			"type": "jg",
+			"range": "less",
+			"value": [22, 10]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [4, 2]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [212, 221]
+		}
+	],
+	"charts": [
+		{
+			"id": "exfa04",
+			"difficulty": "edit"
+		},
+		{
+			"id": "VANiSCentIaf2",
+			"difficulty": "edit",
+			"title_show": true
+		},
+		{
+			"id": "iNFIlTraTIONGaMeVersMA11OWlXEnSTRal",
+			"difficulty": "edit",
+			"title_show": true
+		}
+	]
+}

@@ -1,0 +1,45 @@
+{
+	"title": "<c.#b9e9c9>超人</c>",
+	"subtitle": "OpenTaiko 2026 Choujin",
+	"level": 11.2,
+	"dan_tick": 3,
+	"dan_tick_color": [80, 200, 120],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [100, 100]
+		},
+		{
+			"type": "jg",
+			"range": "less",
+			"value": [28, 13]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [5, 3]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [172, 179]
+		}
+	],
+	"charts": [
+		{
+			"id": "SUBwOOFercARNIVAllIMefRuit",
+			"difficulty": "oni"
+		},
+		{
+			"id": "PatHEtiCmouSEtAtSuoto",
+			"difficulty": "oni",
+			"title_show": true
+		},
+		{
+			"id": "luNARFrAgMeNTqLoudPAtCH",
+			"difficulty": "edit",
+			"title_show": true
+		}
+	]
+}

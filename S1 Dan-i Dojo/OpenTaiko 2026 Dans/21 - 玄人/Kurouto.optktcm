@@ -1,0 +1,45 @@
+{
+	"title": "<c.#f3a0bf>玄人</c>",
+	"subtitle": "OpenTaiko 2026 Kurouto",
+	"level": 10.5,
+	"dan_tick": 3,
+	"dan_tick_color": [224, 17, 95],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [100, 100]
+		},
+		{
+			"type": "jg",
+			"range": "less",
+			"value": [60, 40]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [6, 3]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [197, 209]
+		}
+	],
+	"charts": [
+		{
+			"id": "extrATeRrEstRiALkObOldfROMThemOoNQlOuDPATCh",
+			"difficulty": "oni"
+		},
+		{
+			"id": "RAVEnMETeOrItElAlOT",
+			"difficulty": "oni",
+			"title_show": true
+		},
+		{
+			"id": "NoCoNcISIOnFuLlDEcEPTiOnoffIcIAlAz3",
+			"difficulty": "edit",
+			"title_show": true
+		}
+	]
+}

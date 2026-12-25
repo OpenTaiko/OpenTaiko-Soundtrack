@@ -1,0 +1,12 @@
+{
+	"hidden_index": 3,
+	"rarity": "Mythical",
+	"condition": "dc",
+	"type": "me",
+	"values": [
+		1, 0
+	],
+	"references": [
+		"optk2024dan25"
+	]
+}

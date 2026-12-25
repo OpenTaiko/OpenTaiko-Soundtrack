@@ -1,0 +1,45 @@
+{
+	"title": "<c.#a8bbe9>名人</c>",
+	"subtitle": "OpenTaiko 2026 Meijin",
+	"level": 10.8,
+	"dan_tick": 3,
+	"dan_tick_color": [37, 84, 199],
+	"exams": [
+		{
+			"type": "g",
+			"range": "more",
+			"value": [100, 100]
+		},
+		{
+			"type": "jg",
+			"range": "less",
+			"value": [45, 22]
+		},
+		{
+			"type": "jb",
+			"range": "less",
+			"value": [5, 3]
+		},
+		{
+			"type": "r",
+			"range": "more",
+			"value": [178, 196]
+		}
+	],
+	"charts": [
+		{
+			"id": "ReBOOtsiGnAlwtGM",
+			"difficulty": "oni"
+		},
+		{
+			"id": "unendiNGFreeDomdashYs3PIEcEINFInitustatSUotOrEveRSedbYDAshy",
+			"difficulty": "oni",
+			"title_show": true
+		},
+		{
+			"id": "repriSLTATSuoTO",
+			"difficulty": "edit",
+			"title_show": true
+		}
+	]
+}

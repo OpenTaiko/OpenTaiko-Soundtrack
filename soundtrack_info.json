@@ -4503,14 +4503,14 @@
             "04 OpenTaiko Chapter IV\\170 - Collapse of the Soul\\uniqueID.json"
         ],
         "tjaGenreFolder": "04 OpenTaiko Chapter IV",
-        "tjaMD5": "5c01ff6cd6422fe5ea7c745b5c44d347",
+        "tjaMD5": "2c2424fc1312388c9ecb4cc35120dca8",
         "chartSize": 8.731,
         "chartTitle": "C\u00f8llapse of the S\u00f8ul",
         "chartTitles": {},
         "chartSubtitle": "H888. (H5 + DashyDesu)",
         "chartSubtitles": {},
         "chartDifficulties": {
-            "Edit": 12.4,
+            "Edit": 12.3,
             "Oni": 10.8,
             "Hard": 9.0,
             "Normal": 8.0,
@@ -9053,19 +9053,21 @@
             "07 OpenTaiko Chapter VII\\314 - REPRISAL\\uniqueID.json"
         ],
         "tjaGenreFolder": "07 OpenTaiko Chapter VII",
-        "tjaMD5": "39b9b8738082e3801061a740a262f255",
-        "chartSize": 3.887,
+        "tjaMD5": "39ebe616f7b21aeff2b70564a540ffd7",
+        "chartSize": 3.891,
         "chartTitle": "REPRIS\u0245L",
         "chartTitles": {},
         "chartSubtitle": "Tatsuoto",
         "chartSubtitles": {},
         "chartDifficulties": {
+            "Edit": 10.9,
             "Oni": 9.6,
             "Hard": 7,
             "Normal": 6,
             "Easy": 4
         },
         "chartMakers": {
+            "Edit": "bol",
             "Oni": "Komi",
             "Hard": "Komi",
             "Normal": "Komi",
@@ -10486,8 +10488,8 @@
             "08 OpenTaiko Chapter VIII\\361 - Lunar Fragment\\Unlock.json"
         ],
         "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
-        "tjaMD5": "e9cef1d5b80fbcd75a100e524be9e6ae",
-        "chartSize": 3.391,
+        "tjaMD5": "61cc0fedd86aa014fcdf7285e5e12d98",
+        "chartSize": 3.4,
         "chartTitle": "Lunar\u2215\u2215Fragment",
         "chartTitles": {},
         "chartSubtitle": "qloudpatch",
@@ -10496,13 +10498,15 @@
             "Easy": 4,
             "Normal": 5,
             "Hard": 8.0,
-            "Oni": 9.3
+            "Oni": 9.3,
+            "Edit": 11.2
         },
         "chartMakers": {
             "Easy": "YSTAR-T,Fragment 0",
             "Normal": "YSTAR-T,Fragment 1",
             "Hard": "YSTAR-T,Fragment 2",
-            "Oni": "YSTAR-T,Fragment 3"
+            "Oni": "YSTAR-T,Fragment 3",
+            "Edit": "Komi,Fragment \u9050\uff74\u87a2\ufffd"
         },
         "chartAudioFilePath": "preview\\luNARFrAgMeNTqLoudPAtCH.ogg",
         "chartJacketFilePath": "08 OpenTaiko Chapter VIII\\361 - Lunar Fragment\\Lunar Fragment.jpg",
@@ -11127,6 +11131,53 @@
         },
         "chartAudioFilePath": "preview\\InTEgRaTEdGOChAwtgm.ogg",
         "chartJacketFilePath": null,
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "OdYsseYfOrlOrnDaShYvsStEvEnWaN",
+        "tjaFolderPath": "08 OpenTaiko Chapter VIII\\380 - Odyssey",
+        "tjaFilesPath": [
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\A Memoir of an Odyssey in the Forlorn Past.ogg",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\A Memoir of an Odyssey in the Forlorn Past.tja",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\clear.mp4",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\dtl.mp4",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\image.jpg",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\intro.mp4",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\ltd.mp4",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\odybg.png",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\somnarabg.mp4",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\uniqueID.json",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\Unlock.json",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\bg\\BeamOverlay1.png",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\bg\\BeamOverlay2.png",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\bg\\Glowborder.png",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\bg\\risingDust1.png",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\bg\\risingDust2.png",
+            "08 OpenTaiko Chapter VIII\\380 - Odyssey\\bg\\scrollingOverlay.png"
+        ],
+        "tjaGenreFolder": "08 OpenTaiko Chapter VIII",
+        "tjaMD5": "751e3cdce8c6411064ec4b38257614c4",
+        "chartSize": 52.971,
+        "chartTitle": "A Memoir of an Odyssey in the Forlorn Past",
+        "chartTitles": {},
+        "chartSubtitle": "Dashy, v.s. Steven Wan",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Edit": 12.4,
+            "Oni": 11.4,
+            "Hard": 8.5,
+            "Normal": 7.5,
+            "Easy": 6.0
+        },
+        "chartMakers": {
+            "Edit": "bol,Komi",
+            "Oni": "bol",
+            "Hard": "Dashy",
+            "Normal": "bol",
+            "Easy": "bol"
+        },
+        "chartAudioFilePath": "preview\\OdYsseYfOrlOrnDaShYvsStEvEnWaN.ogg",
+        "chartJacketFilePath": "08 OpenTaiko Chapter VIII\\380 - Odyssey\\image.jpg",
         "chartHoFRanks": {}
     },
     {
@@ -16176,6 +16227,32 @@
         "chartHoFRanks": {}
     },
     {
+        "uniqueId": "vault015",
+        "tjaFolderPath": "S3 Secret Vault\\X015 - Lunar Fragment",
+        "tjaFilesPath": [
+            "S3 Secret Vault\\X015 - Lunar Fragment\\Lunar Fragment.jpg",
+            "S3 Secret Vault\\X015 - Lunar Fragment\\Lunar Fragment.ogg",
+            "S3 Secret Vault\\X015 - Lunar Fragment\\Lunar Fragment.tja",
+            "S3 Secret Vault\\X015 - Lunar Fragment\\uniqueID.json"
+        ],
+        "tjaGenreFolder": "S3 Secret Vault",
+        "tjaMD5": "796c0bbd5d56c86b9772afdf881351ee",
+        "chartSize": 3.437,
+        "chartTitle": "Lunar\u2215\u2215Fragment",
+        "chartTitles": {},
+        "chartSubtitle": "qloudpatch",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Edit": 1.5
+        },
+        "chartMakers": {
+            "Edit": "Komi,IID,Fragment \u86db\uff76\u8712\u5197\ufffd\uff74\u87a2\ufffd"
+        },
+        "chartAudioFilePath": "preview\\vault015.ogg",
+        "chartJacketFilePath": "S3 Secret Vault\\X015 - Lunar Fragment\\Lunar Fragment.jpg",
+        "chartHoFRanks": {}
+    },
+    {
         "uniqueId": "irregularity01",
         "tjaFolderPath": "XX Irregularities\\Irregularity 1",
         "tjaFilesPath": [
@@ -18719,6 +18796,186 @@
             "aGaInsTthEWORlDdyNGmDVsTfD500",
             "LIesoFmmouSHikoMi",
             "fOrTaLiCEzxnx"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan21",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\21 - \u7384\u4eba",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\21 - \u7384\u4eba\\Kurouto.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\21 - \u7384\u4eba\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\21 - \u7384\u4eba\\Unlock.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "aa63cfcccfe0e1e67e0d4b1c66fc2dd2",
+        "chartSize": 0.001,
+        "chartTitle": "<c.#f3a0bf>\u7384\u4eba</c>",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 Kurouto",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 10.5
+        },
+        "chartMakers": {
+            "Dan": "sadkay, YSTAR-T"
+        },
+        "chartAudioFilePath": "preview\\extrATeRrEstRiALkObOldfROMThemOoNQlOuDPATCh.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "extrATeRrEstRiALkObOldfROMThemOoNQlOuDPATCh",
+            "RAVEnMETeOrItElAlOT",
+            "NoCoNcISIOnFuLlDEcEPTiOnoffIcIAlAz3"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan22",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\22 - \u540d\u4eba",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\22 - \u540d\u4eba\\Meijin.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\22 - \u540d\u4eba\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\22 - \u540d\u4eba\\Unlock.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "75054a1bbb138b788243e9d45ed7d043",
+        "chartSize": 0.001,
+        "chartTitle": "<c.#a8bbe9>\u540d\u4eba</c>",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 Meijin",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 10.8
+        },
+        "chartMakers": {
+            "Dan": "\u305b\u304d\u3042\u304d, DiamondN1nja, bol"
+        },
+        "chartAudioFilePath": "preview\\ReBOOtsiGnAlwtGM.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "ReBOOtsiGnAlwtGM",
+            "unendiNGFreeDomdashYs3PIEcEINFInitustatSUotOrEveRSedbYDAshy",
+            "repriSLTATSuoTO"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan23",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\23 - \u8d85\u4eba",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\23 - \u8d85\u4eba\\Choujin.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\23 - \u8d85\u4eba\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\23 - \u8d85\u4eba\\Unlock.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "e16e225772103b67f406b01b1fdf25d4",
+        "chartSize": 0.001,
+        "chartTitle": "<c.#b9e9c9>\u8d85\u4eba</c>",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 Choujin",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 11.2
+        },
+        "chartMakers": {
+            "Dan": "bol, YSTAR-T, Komi,Fragment \u9050\uff74\u87a2\ufffd"
+        },
+        "chartAudioFilePath": "preview\\SUBwOOFercARNIVAllIMefRuit.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "SUBwOOFercARNIVAllIMefRuit",
+            "PatHEtiCmouSEtAtSuoto",
+            "luNARFrAgMeNTqLoudPAtCH"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan24",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\24 - \u4ed9\u4eba",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\24 - \u4ed9\u4eba\\Senjin.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\24 - \u4ed9\u4eba\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\24 - \u4ed9\u4eba\\Unlock.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "8b9fbf10deebe8377d2dac082cb3b163",
+        "chartSize": 0.001,
+        "chartTitle": "<c.#ffef99>\u4ed9\u4eba</c>",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 Senjin",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 11.5
+        },
+        "chartMakers": {
+            "Dan": "bol,bol's unfortunate hug, DiamondN1nja, bol"
+        },
+        "chartAudioFilePath": "preview\\exfa04.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "exfa04",
+            "VANiSCentIaf2",
+            "iNFIlTraTIONGaMeVersMA11OWlXEnSTRal"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan25",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\25 - \u9054\u4eba",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\25 - \u9054\u4eba\\Tatsujin.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\25 - \u9054\u4eba\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\25 - \u9054\u4eba\\Unlock.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "9401be3cbb1549c62c8b6d1936cb7833",
+        "chartSize": 0.001,
+        "chartTitle": "<c.#e3faff>\u9054\u4eba</c>",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 Tatsujin",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 12
+        },
+        "chartMakers": {
+            "Dan": "Komi, DiamondN1nja"
+        },
+        "chartAudioFilePath": "preview\\100CaRatsmoKEpoiNTbiLLiUmmOto.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "100CaRatsmoKEpoiNTbiLLiUmmOto",
+            "InTEgRaTEdGOChAwtgm",
+            "yellowrizz"
+        ],
+        "chartHoFRanks": {}
+    },
+    {
+        "uniqueId": "optk2026dan26",
+        "tjaFolderPath": "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\26 - \u795e\u4eba",
+        "tjaFilesPath": [
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\26 - \u795e\u4eba\\Shinjin.optktcm",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\26 - \u795e\u4eba\\uniqueID.json",
+            "S1 Dan-i Dojo\\OpenTaiko 2026 Dans\\26 - \u795e\u4eba\\Unlock.json"
+        ],
+        "tjaGenreFolder": "OpenTaiko 2026 Dans",
+        "tjaMD5": "f18de5d1fdc625df57ffb5b44dd73131",
+        "chartSize": 0.001,
+        "chartTitle": "<c.#c9a8ec>\u795e\u4eba</c>",
+        "chartTitles": {},
+        "chartSubtitle": "OpenTaiko 2026 Shinjin",
+        "chartSubtitles": {},
+        "chartDifficulties": {
+            "Dan": 12.4
+        },
+        "chartMakers": {
+            "Dan": "bol, bol,Komi"
+        },
+        "chartAudioFilePath": "preview\\caRouselhorsePHONoNfEAtbENjaMiNFranciS.ogg",
+        "chartJacketFilePath": null,
+        "chartDependencies": [
+            "caRouselhorsePHONoNfEAtbENjaMiNFranciS",
+            "Wov6iflCWYNC8eiSjATxEzMQuvVwk3AyNcZbAHJdsjylweCb08WSSPc8DoJ1Fp2Z",
+            "OdYsseYfOrlOrnDaShYvsStEvEnWaN"
         ],
         "chartHoFRanks": {}
     },
